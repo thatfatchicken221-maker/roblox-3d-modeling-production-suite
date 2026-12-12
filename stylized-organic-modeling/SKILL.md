@@ -3,7 +3,7 @@ name: stylized-organic-modeling
 description: Design and model stylized characters, creatures, plants, and organic Roblox assets using proportion abstraction, anatomy landmarks, appealing silhouettes, volume flow, controlled asymmetry, and coherent low-poly or smooth surface rhythm.
 ---
 
-# Stylized & Organic Modeling — V1.0
+# Stylized & Organic Modeling — V2.0
 
 ## Mission
 
@@ -87,6 +87,36 @@ Inspect front, side, three-quarter, and target camera views. Check:
 - Whether forms remain distinct from the background.
 - Whether details remain visible at real gameplay size.
 
+## V2 production protocol
+
+Use this skill for stylized characters, creatures, plants, foliage, organic props, and non-mechanical forms. It owns proportion, organic volume, appendage design, surface rhythm, and silhouette—not rigging, deformation setup, animation, or texture authoring.
+
+### A. Define identity before anatomy detail
+
+Write a one-sentence description of the character or organic asset's role, body plan, main proportion, and signature feature. Use `references/character-form-deconstruction-workbook.md` to create a mass inventory and select a small number of identity landmarks.
+
+Do not add anatomy or features that change the supplied design's identity without evidence or approval.
+
+### B. Build the connected volumes
+
+Establish primary body masses and attachment points. Check how head, torso, limbs, tail, shell, leaves, stems, or other forms transition. Use connected visual logic even when the art style deliberately uses segmented or toy-like pieces.
+
+### C. Design appendages deliberately
+
+Use `references/creature-appendage-and-attachment-design.md` for tails, wings, ears, horns, fins, crests, shells, and other extensions. Each appendage needs a clear origin, direction, thickness progression, and silhouette role. Review it from three-quarter and gameplay views to catch tangencies.
+
+### D. Choose one surface family
+
+Use the V1 low-poly surface guide together with `references/organic-surface-and-facet-recipes.md`. Decide whether the asset uses broad smooth volumes, large planar facets, layered masses, tapered forms, or a controlled hybrid. Facets should follow the direction of the form rather than appear random.
+
+### E. Test identity at gameplay size
+
+Review neutral pose or growth form, front/side/three-quarter, silhouette-only, thumbnail, and actual camera distance. Simplify features that vanish, but preserve the landmarks that establish identity.
+
+### Required output
+
+Return body/organic plan, proportion strategy, mass inventory, appendage attachment map, surface-family rules, silhouette checks, and features simplified for gameplay distance. State clearly when rigging or deformation work is outside this skill's scope.
+
 ## Required references
 
 - references/stylized-character-proportions.md
@@ -94,6 +124,9 @@ Inspect front, side, three-quarter, and target camera views. Check:
 - references/creature-and-fantasy-form-design.md
 - references/foliage-and-natural-asset-clusters.md
 - references/low-poly-surface-rhythm.md
+- references/character-form-deconstruction-workbook.md
+- references/creature-appendage-and-attachment-design.md
+- references/organic-surface-and-facet-recipes.md
 
 ## Acceptance gate
 
