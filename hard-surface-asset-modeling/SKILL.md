@@ -3,7 +3,7 @@ name: hard-surface-asset-modeling
 description: Design and model polished hard-surface Roblox assets such as props, tools, furniture, machinery, devices, weapons-as-game-fiction props, and mechanical assemblies through strong construction logic, clean transitions, layered forms, and deliberate detail.
 ---
 
-# Hard-Surface Asset Modeling — V1.0
+# Hard-Surface Asset Modeling — V2.0
 
 ## Mission
 
@@ -86,6 +86,36 @@ Inspect front, side, top, and three-quarter views. Then view it at gameplay scal
 - No functional feature hidden by decoration.
 - No unnecessary complexity.
 
+## V2 production protocol
+
+Use this skill for rigid props, devices, furniture, containers, machinery, fixtures, and other hard-surface assets. It owns the object's geometry and construction logic, not software-specific operations, UVs, texture painting, rigging, or export.
+
+### A. Define function before decoration
+
+Write a functional description of the prop. Identify the main body, parts the player touches or uses, supports, openings, and parts that move or separate. If the brief does not establish a feature, do not invent it as fact.
+
+### B. Build a part and connection map
+
+Use `references/functional-prop-construction-recipes.md` to choose a construction family. Break the object into primary shell, functional modules, supports, and selected identity features. Give every major part a role and explain how it connects.
+
+Use `references/parting-lines-and-assembly-logic.md` to decide which boundaries are seams, joints, insets, overlaps, trims, openings, or material breaks. Do not model a graphic line as a physical gap unless the construction requires one.
+
+### C. Establish edge and surface rules
+
+Choose a small edge vocabulary: crisp, chamfered, broadly bevelled, rounded, stepped, or recessed. Keep the main silhouette treatment consistent. Add smaller transitions only where they clarify the shape at the target camera distance.
+
+### D. Add details by priority
+
+Primary body first; construction and functional details second; tiny identity accents last. Reject random vents, screws, labels, panels, and floating parts. A detail must communicate function, assembly, material boundary, scale, or identity.
+
+### E. Diagnose before rebuilding
+
+When the model looks weak, use `references/hard-surface-diagnostic-atlas.md`. Check the primary form with detail hidden, then edge transitions, part joins, and gameplay scale. Fix the identified defect rather than rewriting the whole asset.
+
+### Required output
+
+Return a part breakdown, connection logic, edge-language rules, detail hierarchy, missing reference views, intended viewing distance, and a review list of likely failure points. If an asset is part of a family, pass its style rules to Model Polish & Style Cohesion.
+
 ## Required references
 
 - references/primitive-to-primary-form.md
@@ -93,6 +123,9 @@ Inspect front, side, top, and three-quarter views. Then view it at gameplay scal
 - references/mechanical-assembly-and-panel-breakup.md
 - references/topology-and-surface-flow.md
 - references/prop-design-patterns.md
+- references/functional-prop-construction-recipes.md
+- references/parting-lines-and-assembly-logic.md
+- references/hard-surface-diagnostic-atlas.md
 
 ## Acceptance gate
 
