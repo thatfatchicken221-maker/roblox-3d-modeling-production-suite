@@ -3,7 +3,7 @@ name: environment-and-architecture-modeling
 description: Model coherent Roblox environments, buildings, rooms, streets, modular architecture, terrain forms, and set pieces using spatial planning, player scale, massing, modular logic, navigability, and composition.
 ---
 
-# Environment & Architecture Modeling — V3.0
+# Environment & Architecture Modeling — V4.0
 
 ## Mission
 
@@ -155,6 +155,25 @@ Prioritise entry points, objectives, route decisions, and focal spaces. Keep tra
 
 Return a top-down spatial plan, route and zone map, massing views, landmark hierarchy, modular-kit contract, avatar-scale and camera-clearance review, detail-density plan, and location-based issue list. State which spaces were only visually reviewed and which were actually walked or tested in the target experience.
 
+## V4 production protocol
+
+V4 validates an environment from the player's route outward. An overhead composition is not sufficient evidence that a space is readable or usable.
+
+### Gate 1 — Route-first plan
+Write the intended player journey before detailing. Map entry, route choices, landmarks, interaction spaces, transitions, exits, and inaccessible decorative zones. For each critical position, state what the player should see and understand.
+
+### Gate 2 — Minimum modular assembly
+Define the kit's grid, connection faces, standard relationships, openings, transitions, and allowed exceptions. Test a compact assembly containing a straight run, corner, opening, height transition, and end condition before expanding the environment. Correct connection rules rather than hiding mismatches with filler geometry.
+
+### Gate 3 — Player and camera review
+Inspect doorways, narrow passages, turns, stairs or ramps, overhead elements, platforms, and camera-near-wall positions. Record clear, constrained, blocked, or unverified. A visual check is not proof of collision, traversal, camera-script, or multiplayer behaviour.
+
+### Gate 4 — Composition scorecard
+Score spatial hierarchy, landmark clarity, route readability, player scale, modular coherence, detail distribution, silhouette variety, and visual cohesion. Keep critical route or access failures visible even when other scores are strong.
+
+### Required V4 deliverables
+Return a route-first spatial plan, player-position view list, modular-kit contract and seam-test results, clearance/camera casebook, composition scorecard, exception register, and explicit list of checks not performed in the target experience.
+
 ## Required references
 
 - references/modular-kit-and-grid-planning.md
@@ -169,6 +188,10 @@ Return a top-down spatial plan, route and zone map, massing views, landmark hier
 - references/modular-architecture-connection-spec.md
 - references/player-scale-and-camera-clearance-audit.md
 
+- references/route-first-spatial-validation-workbook.md
+- references/modular-kit-integration-and-seam-tests.md
+- references/player-clearance-and-camera-casebook.md
+- references/environment-composition-review-scorecard.md
 ## Acceptance gate
 
 The environment has a readable spatial plan, intentional massing, consistent module logic, player-appropriate scale, understandable routes, and distinctive landmarks. The player should be able to read the space before inspecting its small details.
