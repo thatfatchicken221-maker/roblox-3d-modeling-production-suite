@@ -1,78 +1,72 @@
-# Roblox 3D Modeling Production Suite V2.0
+# Roblox 3D Modeling Production Suite V3.0
 
-**R3DMP V2.0 · Geometry craft and visual-design edition**
+**R3DMP V3.0 · Reference-led modelling craft and production review**
 
-A standalone five-skill collection for planning, shaping, building, and refining original 3D models for Roblox experiences. It focuses on the craft of modelling: form, silhouette, proportion, shape language, structure, surface transitions, modular environments, organic forms, and visual polish.
+A five-skill Agent Skills collection for planning, shaping, constructing, and refining original 3D models for Roblox experiences. V3 strengthens the path from visual reference to deliberate geometry: evidence capture, design DNA, silhouette proof, construction logic, player-scale environment design, organic volume flow, and evidence-based quality review.
 
-This pack is deliberately separate from the Roblox Blender Production Suite. It is software-agnostic modelling guidance with Roblox-aware visual and performance considerations. It does not replace Blender workflow instructions, UV/texturing workflows, rigging, animation, or export optimisation.
+This pack stays separate from the Roblox Blender Production Suite. It explains **what the model should be and why its forms work**. It does not replace Blender software instructions, UV and material workflows, rigging, animation, or export optimisation.
 
 ## The five skills
 
-1. **form-and-silhouette-design** — turn references and briefs into strong proportions, readable silhouettes, deliberate shape language, and useful blockouts.
-2. **hard-surface-asset-modeling** — design and construct polished props, tools, machinery, furniture, devices, and mechanical assemblies.
-3. **environment-and-architecture-modeling** — create coherent buildings, rooms, modular kits, terrain forms, and navigable environment structures.
-4. **stylized-organic-modeling** — model stylized characters, creatures, plants, and organic forms while preserving appealing proportions and readable anatomy.
-5. **model-polish-and-style-cohesion** — refine geometry, control detail density, unify a model set, review defects, and judge visual quality at Roblox gameplay scale.
+1. **form-and-silhouette-design** — translate references into a measurable form hypothesis, distinctive silhouette, controlled design variations, and approved blockout brief.
+2. **hard-surface-asset-modeling** — design clear assemblies, part connections, support logic, edge profiles, and purposeful details.
+3. **environment-and-architecture-modeling** — plan player journeys, readable landmarks, modular architecture, player scale, and camera clearance.
+4. **stylized-organic-modeling** — preserve identity through proportion, connected volumes, appendage junctions, and controlled organic clusters.
+5. **model-polish-and-style-cohesion** — prioritise defects, harmonise asset families, compare revisions, and report validation honestly.
 
-## Design principles
+## V3 production principles
 
-- Reference-driven, but never blindly copied.
-- Strong primary forms before secondary and tertiary details.
-- Silhouette and proportion before surface decoration.
-- Consistent style across a whole asset set.
-- Geometry should communicate function, material, scale, and identity.
-- Detail should improve readability rather than create noise.
-- Models must be judged in the actual game camera and lighting context.
-- Preserve an existing project's style and useful work unless a change has a clear reason.
+- **Reference evidence first:** distinguish observed facts, reasonable inference, and unknown information.
+- **Primary form before decoration:** prove silhouette, proportion, and mass distribution before adding small detail.
+- **One clear design language:** use deliberate form, edge, thickness, and detail rules across related assets.
+- **Every part earns its place:** geometry must support function, construction, identity, scale, interaction, or the requested theme.
+- **No invented visual clutter:** do not add random greebles, signs, logos, labels, serials, or gibberish text unless explicitly required and approved.
+- **Roblox camera is the judge:** review the model at actual player scale and expected gameplay distance.
+- **Evidence over claims:** separate a design plan, visual review, authoring-application check, and in-experience test.
+- **Preserve useful work:** revise the weakest proven issue instead of rebuilding or decorating without cause.
 
-## Skill structure
+## What's new in V3.0
 
-Each skill contains one `SKILL.md` and eight skill-local Markdown references. The repository still contains exactly five Agent Skills. The repository contains exactly five Agent Skills. The root README and reference index are documentation, not extra skills.
+- Added a V3 production protocol to all five skills while preserving the V2 guidance.
+- Added three specialist references to every skill: 15 new references and **55 skill-local references total**.
+- Added reference-to-blockout decisions, a silhouette test lab, and an originality workbench.
+- Added connection/support logic, edge-profile rules, and a detail-purpose audit for hard-surface assets.
+- Added player-journey planning, modular connection specifications, and avatar/camera clearance review.
+- Added organic volume-flow diagnostics, character identity priorities, and controlled cluster composition.
+- Added severity-ranked geometry review, asset-family consistency comparison, and a final evidence/handoff template.
+- Kept exactly five Agent Skills and Markdown-only file compatibility.
 
-## What's new in V2.0
+## Recommended workflow
 
-- Strengthened all five skill instructions with specialist production protocols and clearer scope boundaries.
-- Added three deep, task-specific references to each skill (15 new references; 40 skill-local references total).
-- Added form deconstruction, proportion/exaggeration matrices, and silhouette diagnosis.
-- Added functional prop construction recipes, parting-line logic, and a hard-surface diagnostic atlas.
-- Added level greyboxing, modular-kit variation, and environment detail-density planning.
-- Added character-form deconstruction, appendage attachment design, and organic surface/facet recipes.
-- Added asset-family style guides, evidence-based critique, and camera-distance detail budgeting.
-- Preserved exactly five skill folders and Markdown-only compatibility.
+1. Provide the game brief and actual visual references. State what each image should guide: shape, proportions, construction, style, or camera scale.
+2. Use **Form & Silhouette Design** to produce the evidence register, design DNA, proportions, and blockout plan.
+3. Use the matching specialist skill: **Hard-Surface**, **Environment & Architecture**, or **Stylized & Organic**.
+4. Use **Model Polish & Style Cohesion** to review defects, camera readability, and asset-family consistency.
+5. Inspect the actual model in the authoring tool and target Roblox experience. Report only tests that were performed.
 
-## How to use the pack
+## How the three production packs work together
 
-For a new asset:
-1. Supply the game brief, intended use, target scale, and visual references.
-2. Use Form & Silhouette Design to establish the design language and primary proportions.
-3. Select the relevant modelling skill: hard-surface, environment/architecture, or stylized/organic.
-4. Use Model Polish & Style Cohesion to review detail hierarchy, consistency, and in-game readability.
-5. Inspect the model in context and revise the weakest visual issue rather than adding detail indiscriminately.
+| 3D Modeling Production Suite | Blender Production Suite | UI/UX Production Suite |
+|---|---|---|
+| Defines form, proportion, construction, and visual quality | Handles Blender operations, UVs/materials, rigging, and export workflow | Designs interfaces, GUI engineering, interaction, and UI QA |
 
-For narrow tasks, invoke only the relevant skill. For a complete asset set, use the five skills as a coordinated modelling team.
+These packs have separate responsibilities and can be used together. The 3D Modeling Suite is not a replacement for the Blender or UI/UX pack.
 
-## Relationship to the Blender suite
+## Structure and compatibility
 
-| This 3D Modeling Suite | Blender Production Suite |
-|---|---|
-| What form should the model have? | How to carry out the Blender workflow |
-| How should proportions and silhouette read? | How to manage Blender modelling operations |
-| How should an environment or prop be constructed? | UVs, materials, rigging, and export pipeline |
-| Which details improve the design? | Technical preparation and optimisation |
-
-Use both packs together when creating Blender assets for Roblox. Keep their responsibilities distinct.
+Each of the five skill folders contains one SKILL.md and **eleven skill-local Markdown references**. That is 55 references across five skills. The root README and reference index are documentation, not additional skills. All skill and reference files are Markdown.
 
 ## Important limits
 
-- These are Agent Skills and Markdown references, not a modelling application or Roblox Studio plugin.
-- Reference diagrams are original text-based design aids, not screenshots or guarantees of a finished result.
-- Model quality must be evaluated using the actual project references, target camera, player scale, and in-game context.
-- No fixed polygon count, bevel width, or proportion is universally correct. Choose budgets from asset importance and experience requirements.
-- A generated model or clean preview is not proof that the asset is ready for a live experience.
+- These are Agent Skills and Markdown references, not a modelling application, Roblox Studio plugin, or automatic quality guarantee.
+- Reference documents contain written workflows, matrices, checklists, and text-based design aids; they are not a supplied image library or screenshots.
+- For reference-led results, provide actual images for the current asset task. Written guidance cannot replace missing visual evidence.
+- No fixed polygon count, bevel width, or proportion is universal. Choose budgets based on asset role, target camera, and experience needs.
+- A clean render or completed checklist does not prove the model is ready for a live Roblox experience.
 
 ## Reference library
 
-Start at [references/README.md](references/README.md) for the shared index and the eight skill-local reference documents inside each skill.
+Open [references/README.md](references/README.md) for the index of all 55 skill-local references.
 
 ---
 **Independent project:** not an official Roblox, Blender, or Anthropic product.

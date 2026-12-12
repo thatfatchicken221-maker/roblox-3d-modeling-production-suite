@@ -1,10 +1,10 @@
-# 3D Modeling Reference Library — V2.0
+# 3D Modeling Reference Library — V3.0
 
-Companion reference index for **Roblox 3D Modeling Production Suite V2.0**. These documents focus on design and geometry decisions: proportions, silhouettes, construction, spatial form, organic shape, and model quality. They are not Blender operation guides, UV/texture manuals, rigging tutorials, or export instructions.
+Companion reference index for **Roblox 3D Modeling Production Suite V3.0**. These documents focus on design and geometry decisions: proportions, silhouettes, construction, spatial form, organic shape, and model quality. They are not Blender operation guides, UV/texture manuals, rigging tutorials, or export instructions.
 
 ## Skill-local reference bundles
 
-Each of the five skills contains eight Markdown references (40 total).
+Each of the five skills contains eleven Markdown references (55 total).
 
 ### 1. Form & Silhouette Design
 - [Reference Analysis and Design Brief](../form-and-silhouette-design/references/reference-analysis-and-design-brief.md)
@@ -53,9 +53,9 @@ Each of the five skills contains eight Markdown references (40 total).
 - [Roblox Readability and Visual Budget](../model-polish-and-style-cohesion/references/roblox-readability-and-visual-budget.md)
 - [Portfolio-Quality Final Pass](../model-polish-and-style-cohesion/references/portfolio-quality-final-pass.md)
 
-## V2.0 additions
+## V3.0 additions
 
-Each skill now has a specialist production protocol that tells the agent when to use the V2 references and what deliverables to produce. V2 references add diagnostic tables, case-based construction recipes, revision workflows, and gameplay-camera review rules.
+Each skill now has a V3 production protocol. V3 adds reference-evidence decisions, camera and silhouette tests, construction audits, player-scale checks, organic volume flow, and evidence-based quality handoffs.
 
 ## Recommended cross-skill workflow
 
@@ -79,3 +79,31 @@ For a large environment, use Form & Silhouette Design for the landmark language,
 - [Asset Family Style Guide Template](../model-polish-and-style-cohesion/references/asset-family-style-guide-template.md)
 - [Model Critique and Revision Workflow](../model-polish-and-style-cohesion/references/model-critique-and-revision-workflow.md)
 - [Camera Distance and Detail Budget Workshop](../model-polish-and-style-cohesion/references/camera-distance-and-detail-budget-workshop.md)
+
+
+## V3.0 new references
+
+### Form & Silhouette Design
+- [Reference-to-Blockout Decision Matrix](../form-and-silhouette-design/references/reference-to-blockout-decision-matrix.md)
+- [Camera-View Silhouette Test Lab](../form-and-silhouette-design/references/camera-view-silhouette-test-lab.md)
+- [Design Variation and Originality Workbench](../form-and-silhouette-design/references/design-variation-and-originality-workbench.md)
+
+### Hard-Surface Asset Modeling
+- [Connection and Support Logic Workbook](../hard-surface-asset-modeling/references/connection-and-support-logic-workbook.md)
+- [Edge Profile and Transition Library](../hard-surface-asset-modeling/references/edge-profile-and-transition-library.md)
+- [Detail Purpose and Function Audit](../hard-surface-asset-modeling/references/detail-purpose-and-function-audit.md)
+
+### Environment & Architecture Modeling
+- [Environment Layout and Landmark Workbook](../environment-and-architecture-modeling/references/environment-layout-and-landmark-workbook.md)
+- [Modular Architecture Connection Specification](../environment-and-architecture-modeling/references/modular-architecture-connection-spec.md)
+- [Player Scale and Camera Clearance Audit](../environment-and-architecture-modeling/references/player-scale-and-camera-clearance-audit.md)
+
+### Stylized & Organic Modeling
+- [Organic Volume Flow and Junction Atlas](../stylized-organic-modeling/references/organic-volume-flow-and-junction-atlas.md)
+- [Character Identity and Feature Priority Workbook](../stylized-organic-modeling/references/character-identity-and-feature-priority-workbook.md)
+- [Foliage and Organic Cluster Composition Recipes](../stylized-organic-modeling/references/foliage-and-organic-cluster-composition-recipes.md)
+
+### Model Polish & Style Cohesion
+- [Geometry Defect Severity and Fix Matrix](../model-polish-and-style-cohesion/references/geometry-defect-severity-and-fix-matrix.md)
+- [Asset Family Style Consistency Matrix](../model-polish-and-style-cohesion/references/asset-family-style-consistency-matrix.md)
+- [Final Review Evidence and Handoff Template](../model-polish-and-style-cohesion/references/final-review-evidence-and-handoff-template.md)

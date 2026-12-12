@@ -3,7 +3,7 @@ name: model-polish-and-style-cohesion
 description: Review and refine Roblox 3D models through detail hierarchy, geometric storytelling, style cohesion, gameplay-scale readability, visual defect detection, and evidence-based quality gates.
 ---
 
-# Model Polish & Style Cohesion — V2.0
+# Model Polish & Style Cohesion — V3.0
 
 ## Mission
 
@@ -80,7 +80,7 @@ Fix issues in this order:
 
 Do not spend time polishing tertiary detail while a primary proportion problem remains.
 
-## V2 production protocol
+## V2 foundation protocol (preserved)
 
 Use this skill after a model or asset family has a stable primary form. It is the final geometry-design reviewer, not a substitute for technical export validation, UV/material work, or Roblox runtime testing.
 
@@ -110,6 +110,45 @@ Distinguish visual review from technical validation. A model is not proven Roblo
 
 Return a family style sheet, defect list with severity, close/normal/far camera review, recommended revisions in priority order, accepted trade-offs, and an explicit visual-review status.
 
+## V3 production protocol
+
+V3 turns polish into an evidence-based review loop. Identify the highest-impact defect, explain why it matters, and verify the correction in the same view. More detail is never the default solution.
+
+### 1. Establish review conditions
+
+Record asset purpose, importance, target scale, expected camera distance, lighting/background context, and related assets. Compare like with like: use consistent framing, camera angle, and scale for before/after reviews.
+
+### 2. Audit the asset in priority order
+
+1. Recognition and primary silhouette.
+2. Proportion, balance, and scale.
+3. Structural clarity and part connections.
+4. Edge and surface transition consistency.
+5. Secondary-form hierarchy.
+6. Tertiary detail and cleanup.
+7. Fit with the wider asset family.
+
+Use the V3 defect-severity matrix to classify issues by gameplay impact and visual prominence. Fix the root cause rather than masking it with another part.
+
+### 3. Compare the asset family
+
+Use the V3 style-consistency matrix to compare proportion families, edge language, thickness, shape vocabulary, detail density, and repeated motifs. Record deliberate exceptions and their reasons. Do not force unique hero assets into identical geometry.
+
+### 4. Run remove, clarify, harmonise, and verify
+
+- **Remove:** meaningless decoration, unsupported text, floating parts, accidental noise, and details that vanish.
+- **Clarify:** weak silhouettes, unclear connections, cramped openings, or ambiguous overlaps.
+- **Harmonise:** inconsistent edges, thickness, proportion logic, and repeated asset treatment.
+- **Verify:** compare before/after views under matching conditions and check that the intended issue is actually improved.
+
+### 5. Produce an honest handoff
+
+Use the V3 evidence template. Separate design review, visual inspection, application-level checks, and in-experience tests. Record what was seen, what was changed, what remains uncertain, and which checks were not performed. Never convert a clean render into a claim of Roblox readiness.
+
+### Required V3 deliverables
+
+Return a severity-ranked issue register, family consistency sheet, before/after evidence references where available, ordered fix list, accepted trade-offs, unresolved risks, and final status with explicit test coverage.
+
 ## Required references
 
 - references/detail-hierarchy-and-frequency.md
@@ -120,6 +159,9 @@ Return a family style sheet, defect list with severity, close/normal/far camera 
 - references/asset-family-style-guide-template.md
 - references/model-critique-and-revision-workflow.md
 - references/camera-distance-and-detail-budget-workshop.md
+- references/geometry-defect-severity-and-fix-matrix.md
+- references/asset-family-style-consistency-matrix.md
+- references/final-review-evidence-and-handoff-template.md
 
 ## Acceptance gate
 

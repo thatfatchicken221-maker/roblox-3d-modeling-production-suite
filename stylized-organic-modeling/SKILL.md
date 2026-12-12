@@ -3,7 +3,7 @@ name: stylized-organic-modeling
 description: Design and model stylized characters, creatures, plants, and organic Roblox assets using proportion abstraction, anatomy landmarks, appealing silhouettes, volume flow, controlled asymmetry, and coherent low-poly or smooth surface rhythm.
 ---
 
-# Stylized & Organic Modeling — V2.0
+# Stylized & Organic Modeling — V3.0
 
 ## Mission
 
@@ -87,7 +87,7 @@ Inspect front, side, three-quarter, and target camera views. Check:
 - Whether forms remain distinct from the background.
 - Whether details remain visible at real gameplay size.
 
-## V2 production protocol
+## V2 foundation protocol (preserved)
 
 Use this skill for stylized characters, creatures, plants, foliage, organic props, and non-mechanical forms. It owns proportion, organic volume, appendage design, surface rhythm, and silhouette—not rigging, deformation setup, animation, or texture authoring.
 
@@ -117,6 +117,38 @@ Review neutral pose or growth form, front/side/three-quarter, silhouette-only, t
 
 Return body/organic plan, proportion strategy, mass inventory, appendage attachment map, surface-family rules, silhouette checks, and features simplified for gameplay distance. State clearly when rigging or deformation work is outside this skill's scope.
 
+## V3 production protocol
+
+V3 treats stylisation as a consistent system of proportion, volume flow, and feature priority. The goal is an intentional character or organic asset, not a generic smooth shape or noisy low-poly approximation.
+
+### 1. Define the identity anchors
+
+Write a short identity statement and select a small set of features that must remain recognisable. These may include head-to-body ratio, body plan, posture, signature appendage, canopy outline, or distinctive organic cluster. Separate reference-observed anatomy from artistic interpretation.
+
+Use the V3 identity worksheet to decide which landmarks carry recognition at the actual camera distance. Do not add features that change the subject's identity without instruction.
+
+### 2. Build a connected volume plan
+
+List the primary masses and their attachment zones. For each connection, define origin, direction, thickness, taper, overlap, and intended contour. Use the V3 volume-flow atlas to prevent disconnected-looking parts, accidental tangencies, and abrupt thickness changes.
+
+For characters and creatures, inspect how head, torso, limbs, tail, wings, horns, ears, or shell relate as one readable silhouette. For plants, inspect trunk/stem, canopy, leaf groups, and roots as a coherent growth structure.
+
+### 3. Choose one surface family
+
+Select a clear surface language: broad smooth masses, deliberate planar facets, layered forms, tapered forms, or a controlled hybrid. Facets should follow the volume direction. Do not add random surface noise to make a model appear finished.
+
+### 4. Compose repeated organic forms
+
+For foliage, hair-like masses, petals, scales, feathers, or other repeated forms, use the V3 cluster recipes. Establish a dominant flow, vary size and angle within a controlled range, leave intentional negative spaces, and avoid identical copy-paste rhythm. Repeated forms should read as a designed group from gameplay distance.
+
+### 5. Test identity before polish
+
+Review front, side, three-quarter, silhouette-only, thumbnail, and gameplay-camera views. Check ground contact, balance, attachment clarity, and which features disappear at distance. Simplify low-value details while protecting identity anchors.
+
+### Required V3 deliverables
+
+Return an identity statement, landmark priority list, mass and attachment map, proportion strategy, surface-family rules, cluster plan where relevant, camera-view critique, and list of simplified or omitted features. State clearly when rigging, deformation, animation, or texture authoring is outside this skill's scope.
+
 ## Required references
 
 - references/stylized-character-proportions.md
@@ -127,6 +159,9 @@ Return body/organic plan, proportion strategy, mass inventory, appendage attachm
 - references/character-form-deconstruction-workbook.md
 - references/creature-appendage-and-attachment-design.md
 - references/organic-surface-and-facet-recipes.md
+- references/organic-volume-flow-and-junction-atlas.md
+- references/character-identity-and-feature-priority-workbook.md
+- references/foliage-and-organic-cluster-composition-recipes.md
 
 ## Acceptance gate
 

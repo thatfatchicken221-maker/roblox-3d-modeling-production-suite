@@ -3,7 +3,7 @@ name: form-and-silhouette-design
 description: Translate Roblox game briefs and visual references into distinctive 3D forms using proportion systems, silhouette design, negative space, shape language, and iterative blockouts.
 ---
 
-# Form & Silhouette Design — V2.0
+# Form & Silhouette Design — V3.0
 
 ## Mission
 
@@ -95,7 +95,7 @@ Provide:
 - Features that must remain readable in-game.
 - Open questions for the modelling implementation.
 
-## V2 production protocol
+## V2 foundation protocol (preserved)
 
 Use this skill at the start of a new model or whenever the underlying design feels generic, poorly proportioned, or difficult to recognise. Do not jump straight to surface detailing.
 
@@ -132,6 +132,34 @@ Approve the form when recognition, proportions, scale, and primary negative spac
 
 Return a concise design brief, evidence/assumption record, volume inventory, proportion sheet, silhouette notes, blockout critique, and unresolved decisions. Do not claim a rendered or tested model exists unless it has actually been created and inspected.
 
+## V3 production protocol
+
+V3 makes this skill the design authority for a model. Convert reference evidence into a deliberate, testable form plan before another skill builds detail.
+
+### 1. Lock the brief and evidence
+
+Create a compact brief covering purpose, player interaction, target scale, expected camera distance, style, and required features. For every supplied reference, identify the view and the feature it is meant to explain. Separate findings into **Observed**, **Inferred**, and **Unknown**. Record contradictions rather than quietly choosing one. Never invent an unseen back, underside, mechanism, or label as though it were visible.
+
+Use the V3 reference-to-blockout matrix to decide which proportions can be measured, which can only be estimated, and which need a design decision. If the references do not show enough information, state the gap and choose a restrained, coherent proposal.
+
+### 2. Define the design DNA
+
+Write one sentence describing the object's identity. Define the dominant mass, secondary masses, three to five silhouette landmarks, main proportion relationships, important negative spaces, project shape language, and features deliberately excluded. Generate alternatives by changing a controlled design variable, not by adding random decoration. Use the originality workbench to preserve broad design principles while creating a distinct asset.
+
+### 3. Prove the blockout before detail
+
+Build only primary forms. Compare front, side, top where relevant, three-quarter, and gameplay-camera views. Run the camera and silhouette test at thumbnail, normal gameplay, and close inspection scales. Use the same camera, background, and framing when comparing revisions.
+
+If recognition depends on colour, tiny detail, text, or a single flattering angle, revise the primary form. Change one major variable at a time and record why the change should help.
+
+### 4. Hand off a buildable design
+
+The approved brief must include a labelled form inventory, proportion relationships, silhouette landmarks, negative-space requirements, reference evidence, assumptions, target scale, camera checks, and unresolved questions. Identify mandatory, optional, and prohibited features. Pass only stable design decisions to the specialist modelling skill.
+
+### Required V3 deliverables
+
+Return a reference evidence sheet, design-DNA statement, primary/secondary form plan, proportion sheet, view set, blockout critique, revision log, originality notes, and clear approval status. A design plan is not proof that a 3D model has been created.
+
 ## Required references
 
 - references/reference-analysis-and-design-brief.md
@@ -142,6 +170,9 @@ Return a concise design brief, evidence/assumption record, volume inventory, pro
 - references/form-deconstruction-workshop.md
 - references/proportion-exaggeration-matrices.md
 - references/silhouette-critique-and-revision-recipes.md
+- references/reference-to-blockout-decision-matrix.md
+- references/camera-view-silhouette-test-lab.md
+- references/design-variation-and-originality-workbench.md
 
 ## Acceptance gate
 

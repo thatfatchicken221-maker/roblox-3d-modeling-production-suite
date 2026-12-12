@@ -3,7 +3,7 @@ name: environment-and-architecture-modeling
 description: Model coherent Roblox environments, buildings, rooms, streets, modular architecture, terrain forms, and set pieces using spatial planning, player scale, massing, modular logic, navigability, and composition.
 ---
 
-# Environment & Architecture Modeling — V2.0
+# Environment & Architecture Modeling — V3.0
 
 ## Mission
 
@@ -93,7 +93,7 @@ Inspect from player eye height and the actual game camera. Check:
 - Whether background forms distract from playable spaces.
 - Whether focal spaces are visually distinct.
 
-## V2 production protocol
+## V2 foundation protocol (preserved)
 
 Use this skill for rooms, buildings, streets, modular architecture, playable spaces, natural set pieces, and cohesive environment structures. Prioritise player navigation and spatial composition before façade decoration.
 
@@ -121,6 +121,40 @@ Inspect important player positions, not only a free-flying overview. Confirm tha
 
 Return a spatial plan, player route, zone purpose list, massing and landmark plan, modular-kit contract, detail-density map, avatar-scale checks, and unresolved navigation questions. Mark decorative-only regions clearly so they are not overbuilt.
 
+## V3 production protocol
+
+V3 makes the player journey the organising structure of every environment. A room or building is not complete because its facade looks detailed; the space must read, connect, and support the intended play.
+
+### 1. Convert the brief into a spatial contract
+
+Record the environment's purpose, mood, player activities, entry and exit points, route sequence, focal destinations, playable boundaries, and expected camera positions. Mark what players can approach, touch, enter, or only see in the distance. Use the V3 layout workbook to make a top-down zone plan before modelling.
+
+Identify the primary route, optional routes, choke points, decision points, dead ends, and sightline targets. Mark gameplay-critical clearance and interaction areas as constraints.
+
+### 2. Establish massing and landmark hierarchy
+
+Create a blockout of floors, walls, ceilings, terrain, platforms, roofs, and major landmarks. Each zone needs a clear identity and a reason to exist. Use a small number of strong landmarks; avoid making every object equally prominent.
+
+Check the environment from the actual player approach, not only from overhead or free-flying views. A focal feature that cannot be seen from the route is not doing its navigation job.
+
+### 3. Build a modular kit with explicit rules
+
+Use the V3 modular connection specification. Define the repeat unit, compatible edges, corner and end pieces, openings, transition pieces, height changes, and allowed variants. Test a small assembly containing a straight run, corner, opening, and transition before expanding the kit.
+
+Do not hide grid or connection problems behind random filler props. Fix the module or document the intentional exception.
+
+### 4. Validate player scale and camera clearance
+
+Use the V3 avatar-scale audit to check doorway access, corridor turns, stair rhythm, headroom, platforms, interaction zones, camera collision risk, and landmark readability. Check representative player positions through the route. Label decorative, non-traversable paths in the handoff.
+
+### 5. Allocate detail by player attention
+
+Prioritise entry points, objectives, route decisions, and focal spaces. Keep transition zones legible and background regions quieter. Review repeated modules as a group; small details that look fine on one module may become visual noise when repeated.
+
+### Required V3 deliverables
+
+Return a top-down spatial plan, route and zone map, massing views, landmark hierarchy, modular-kit contract, avatar-scale and camera-clearance review, detail-density plan, and location-based issue list. State which spaces were only visually reviewed and which were actually walked or tested in the target experience.
+
 ## Required references
 
 - references/modular-kit-and-grid-planning.md
@@ -131,6 +165,9 @@ Return a spatial plan, player route, zone purpose list, massing and landmark pla
 - references/level-blockout-and-spatial-flow.md
 - references/modular-kit-variation-cookbook.md
 - references/environment-detail-density-map.md
+- references/environment-layout-and-landmark-workbook.md
+- references/modular-architecture-connection-spec.md
+- references/player-scale-and-camera-clearance-audit.md
 
 ## Acceptance gate
 

@@ -1,9 +1,9 @@
 ---
 name: hard-surface-asset-modeling
-description: Design and model polished hard-surface Roblox assets such as props, tools, furniture, machinery, devices, weapons-as-game-fiction props, and mechanical assemblies through strong construction logic, clean transitions, layered forms, and deliberate detail.
+description: Design and model polished hard-surface Roblox assets such as props, tools, furniture, machinery, devices, fictional game props, and mechanical assemblies through strong construction logic, clean transitions, layered forms, and deliberate detail.
 ---
 
-# Hard-Surface Asset Modeling — V2.0
+# Hard-Surface Asset Modeling — V3.0
 
 ## Mission
 
@@ -86,7 +86,7 @@ Inspect front, side, top, and three-quarter views. Then view it at gameplay scal
 - No functional feature hidden by decoration.
 - No unnecessary complexity.
 
-## V2 production protocol
+## V2 foundation protocol (preserved)
 
 Use this skill for rigid props, devices, furniture, containers, machinery, fixtures, and other hard-surface assets. It owns the object's geometry and construction logic, not software-specific operations, UVs, texture painting, rigging, or export.
 
@@ -116,6 +116,42 @@ When the model looks weak, use `references/hard-surface-diagnostic-atlas.md`. Ch
 
 Return a part breakdown, connection logic, edge-language rules, detail hierarchy, missing reference views, intended viewing distance, and a review list of likely failure points. If an asset is part of a family, pass its style rules to Model Polish & Style Cohesion.
 
+## V3 production protocol
+
+V3 treats a hard-surface asset as a designed assembly, not a pile of primitives. Every major part must have a visible reason to exist and a believable relationship to neighbouring parts.
+
+### 1. Establish the assembly contract
+
+Start from the approved form brief. List the main body, functional modules, supports, contact surfaces, openings, interfaces, and parts that actually move or separate. For each item, record its role, approximate proportion, visible boundary, and connection to its neighbours.
+
+Use the V3 connection and support reference to check how the object stands, attaches, opens, is held, or transfers its own weight. This is a visual construction check, not engineering certification. Do not invent mechanisms or moving parts that the brief does not request.
+
+### 2. Choose a coherent construction language
+
+Define shell thickness, primary edge character, panel overlap/inset rules, separate versus continuous assemblies, repeated attachment treatment, and the level of simplification expected at the target camera. Use the V3 transition library to make similar edges behave similarly. Each change in edge treatment must explain form, function, or material intent.
+
+### 3. Build in controlled passes
+
+A. Primary body and silhouette.  
+B. Structural volumes, supports, and meaningful connections.  
+C. Functional interfaces and openings.  
+D. Selected identity details.  
+E. Cleanup and gameplay-scale review.
+
+Do not advance while a major proportion, support, or silhouette issue remains. Keep detail out until the underlying construction reads.
+
+### 4. Audit every detail
+
+Use the V3 detail-purpose audit. For each seam, slot, panel, handle, knob, vent, fastener, graphic, or accent, identify its purpose and confirm that it is visible at the intended scale. Remove features that have no clear purpose. Do not invent labels, logos, serial numbers, warning text, or decorative text; use exact supplied wording only when the brief explicitly requires it.
+
+### 5. Review and hand off
+
+Inspect front, side, top where relevant, three-quarter, and in-game camera views. Look for weak joins, inconsistent thickness, floating parts, unclear overlaps, accidental intersections, awkward tangencies, and details that disappear or merge at gameplay scale. Hand off the part map, connection logic, edge rules, detail rationale, unresolved issues, and truthful visual-review status.
+
+### Required V3 deliverables
+
+Return an assembly map, part-purpose list, connection/support notes, edge-profile rules, detail audit, view-based defect list, revision priorities, and unresolved assumptions. Do not claim mechanical function, collision correctness, or Roblox readiness without the relevant tests.
+
 ## Required references
 
 - references/primitive-to-primary-form.md
@@ -126,6 +162,9 @@ Return a part breakdown, connection logic, edge-language rules, detail hierarchy
 - references/functional-prop-construction-recipes.md
 - references/parting-lines-and-assembly-logic.md
 - references/hard-surface-diagnostic-atlas.md
+- references/connection-and-support-logic-workbook.md
+- references/edge-profile-and-transition-library.md
+- references/detail-purpose-and-function-audit.md
 
 ## Acceptance gate
 
