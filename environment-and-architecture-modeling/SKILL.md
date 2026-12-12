@@ -107,11 +107,11 @@ Build floor, wall, ceiling, platform, roof, terrain, and landmark volumes. Walk 
 
 ### C. Design a complete modular kit
 
-Use existing V1 modular-kit guidance, then `references/modular-kit-variation-cookbook.md` to define connection units, corners, openings, roof transitions, and controlled variants. Test a small sample build before expanding the kit. Do not solve every gap with a random filler prop.
+Use existing V1 modular-kit guidance, then `references/modular-kit-and-grid-planning.md` to define connection units, corners, openings, roof transitions, and controlled variants. Test a small sample build before expanding the kit. Do not solve every gap with a random filler prop.
 
 ### D. Control the visual density
 
-Use `references/environment-detail-density-map.md` to assign focal, playable-support, atmospheric, transition, and quiet zones. A hero entrance may warrant more refinement than distant background buildings. Repetition multiplies detail and visual noise.
+Use `references/environment-composition-review-scorecard.md` to assign focal, playable-support, atmospheric, transition, and quiet zones. A hero entrance may warrant more refinement than distant background buildings. Repetition multiplies detail and visual noise.
 
 ### E. Review in the actual route and camera
 
@@ -176,22 +176,12 @@ Return a route-first spatial plan, player-position view list, modular-kit contra
 
 ## Required references
 
-- references/modular-kit-and-grid-planning.md
-- references/architectural-massing-and-facades.md
-- references/interior-space-and-player-scale.md
-- references/terrain-rocks-and-natural-clusters.md
-- references/environmental-composition-and-landmarks.md
 - references/level-blockout-and-spatial-flow.md
-- references/modular-kit-variation-cookbook.md
-- references/environment-detail-density-map.md
-- references/environment-layout-and-landmark-workbook.md
-- references/modular-architecture-connection-spec.md
-- references/player-scale-and-camera-clearance-audit.md
-
-- references/route-first-spatial-validation-workbook.md
-- references/modular-kit-integration-and-seam-tests.md
-- references/player-clearance-and-camera-casebook.md
+- references/architectural-massing-and-facades.md
+- references/modular-kit-and-grid-planning.md
+- references/interior-space-and-player-scale.md
 - references/environment-composition-review-scorecard.md
+
 ## Acceptance gate
 
 The environment has a readable spatial plan, intentional massing, consistent module logic, player-appropriate scale, understandable routes, and distinctive landmarks. The player should be able to read the space before inspecting its small details.

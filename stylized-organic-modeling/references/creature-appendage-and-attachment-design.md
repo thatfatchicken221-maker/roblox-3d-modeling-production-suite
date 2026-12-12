@@ -1,51 +1,22 @@
-# Creature Appendage and Attachment Design — V2.0
+# Creature Appendage & Volume Attachment Design
 
-## Goal
+## Map each junction
+For every limb, wing, horn, ear, tail, branch, leaf cluster, or appendage, identify its host volume, attachment point, gesture direction, taper, and visible root transition.
 
-Design tails, wings, horns, ears, fins, shells, crests, tendrils, and other appendages so they feel connected to the creature's body plan rather than randomly attached decorations.
+## Choose an attachment pattern
+- Embedded root: appendage emerges from within the host mass.
+- Overlap: one volume visibly sits over another.
+- Socket: appendage enters a clear joint or opening.
+- Continuous flow: connected forms blend together.
+- Layered cluster: smaller forms attach in an intentional sequence.
 
-## 1. Define the appendage's role
+Choose a pattern that fits the art style and keep similar junctions consistent.
 
-For each appendage, record whether it supports movement, balance, sensing, display, defence, protection, identity, or fantasy expression. An appendage may be purely decorative, but its design still needs a clear relationship to the creature.
+## Control volume flow
+Avoid abrupt pinches, accidental lumps, paper-thin roots, disconnected-looking forms, or sudden thickness changes. Preserve negative space between paired appendages.
 
-## 2. Attachment map
+## Diagnose
+Floating appearance → weak root overlap. Bulbous joint → too many masses converge. Weak gesture → direction does not support pose. Muddy silhouette → appendages merge in camera view. Fragile root → taper is too abrupt. Unclear layering → overlap order is ambiguous.
 
-Describe:
-- Where the appendage emerges from the main body.
-- Which direction it extends.
-- How its thickness changes.
-- Whether it is supported by a base, joint, ridge, or socket.
-- How it affects the overall silhouette.
-- Whether it overlaps another appendage or creates negative space.
-
-Do not let appendages simply touch the body at one tiny point unless the style intentionally calls for it.
-
-## 3. Shape progression
-
-A useful appendage often has a clear progression:
-- Base: establishes attachment and thickness.
-- Middle: carries the primary direction or curve.
-- Tip: resolves the silhouette and identity.
-
-Keep taper consistent with the chosen style. Avoid abrupt thickness changes unless they create a deliberate design feature.
-
-## 4. Avoid tangencies
-
-Wings, ears, horns, and tails can merge into the head or torso from a three-quarter view. Check the silhouette from the actual camera and adjust angle, spacing, overlap, or mass. Preserve the character's main outline.
-
-## 5. Balance multiple appendages
-
-When a creature has several appendages, choose one dominant feature and make the rest support it. Repeated appendages should use consistent thickness and construction language, with controlled variations.
-
-## 6. Creature design examples
-
-- **Crested creature:** one dominant crest, smaller secondary ridges, clear skull attachment.
-- **Shell-backed creature:** broad shell mass, visible rim, supporting body beneath it, feet not hidden by the shell.
-- **Long-tailed creature:** tail begins clearly at the pelvis/body, follows a consistent curve, and does not erase leg negative space.
-- **Winged creature:** wings attach to the torso with a clear root mass; folded silhouette and spread silhouette are both considered.
-
-These examples illustrate form relationships, not a fixed anatomy system.
-
-## 7. Review
-
-The appendage has a clear role, an understandable attachment, a deliberate taper or mass progression, a clean silhouette, and does not confuse the creature's main body plan.
+## Gate
+The appendage should appear intentionally attached, show a clear gesture, and remain distinct from its host and neighbours.

@@ -90,7 +90,7 @@ Use `references/asset-family-style-guide-template.md` to record shared shape lan
 
 ### B. Critique with evidence
 
-Use `references/model-critique-and-revision-workflow.md` to convert vague comments into specific defects. Capture the same view before and after. Prioritise recognition, silhouette, proportion, connection logic, surface quality, and style fit—in that order unless a gameplay obstruction is more urgent.
+Use `references/model-review-and-defect-catalogue.md` to convert vague comments into specific defects. Capture the same view before and after. Prioritise recognition, silhouette, proportion, connection logic, surface quality, and style fit—in that order unless a gameplay obstruction is more urgent.
 
 ### C. Allocate details to the camera
 
@@ -170,22 +170,12 @@ Return the evidence-based scorecard, severity-ranked defect list, family style c
 
 ## Required references
 
-- references/detail-hierarchy-and-frequency.md
-- references/material-breakup-through-geometry.md
-- references/model-review-and-defect-catalogue.md
-- references/roblox-readability-and-visual-budget.md
-- references/portfolio-quality-final-pass.md
 - references/asset-family-style-guide-template.md
-- references/model-critique-and-revision-workflow.md
 - references/camera-distance-and-detail-budget-workshop.md
-- references/geometry-defect-severity-and-fix-matrix.md
-- references/asset-family-style-consistency-matrix.md
-- references/final-review-evidence-and-handoff-template.md
-
+- references/model-review-and-defect-catalogue.md
 - references/evidence-based-visual-review-scorecard.md
-- references/asset-family-style-contract-workbook.md
-- references/revision-regression-and-risk-log.md
 - references/release-handoff-and-test-coverage-record.md
+
 ## Acceptance gate
 
 The model reads at the intended scale, has consistent geometry language, contains no distracting construction defects, uses details with a purpose, and fits the surrounding game art direction. Record unresolved issues instead of calling an unverified model finished.

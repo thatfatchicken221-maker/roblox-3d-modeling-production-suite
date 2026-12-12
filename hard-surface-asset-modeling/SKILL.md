@@ -98,7 +98,7 @@ Write a functional description of the prop. Identify the main body, parts the pl
 
 Use `references/functional-prop-construction-recipes.md` to choose a construction family. Break the object into primary shell, functional modules, supports, and selected identity features. Give every major part a role and explain how it connects.
 
-Use `references/parting-lines-and-assembly-logic.md` to decide which boundaries are seams, joints, insets, overlaps, trims, openings, or material breaks. Do not model a graphic line as a physical gap unless the construction requires one.
+Use `references/connection-and-support-logic-workbook.md` to decide which boundaries are seams, joints, insets, overlaps, trims, openings, or material breaks. Do not model a graphic line as a physical gap unless the construction requires one.
 
 ### C. Establish edge and surface rules
 
@@ -110,7 +110,7 @@ Primary body first; construction and functional details second; tiny identity ac
 
 ### E. Diagnose before rebuilding
 
-When the model looks weak, use `references/hard-surface-diagnostic-atlas.md`. Check the primary form with detail hidden, then edge transitions, part joins, and gameplay scale. Fix the identified defect rather than rewriting the whole asset.
+When the model looks weak, use `references/hard-surface-revision-acceptance-cards.md`. Check the primary form with detail hidden, then edge transitions, part joins, and gameplay scale. Fix the identified defect rather than rewriting the whole asset.
 
 ### Required output
 
@@ -176,22 +176,12 @@ Return a part map, interface contract, assembly sequence, failure-diagnostic not
 
 ## Required references
 
-- references/primitive-to-primary-form.md
-- references/bevels-edges-and-surface-transitions.md
-- references/mechanical-assembly-and-panel-breakup.md
-- references/topology-and-surface-flow.md
-- references/prop-design-patterns.md
 - references/functional-prop-construction-recipes.md
-- references/parting-lines-and-assembly-logic.md
-- references/hard-surface-diagnostic-atlas.md
 - references/connection-and-support-logic-workbook.md
-- references/edge-profile-and-transition-library.md
+- references/bevels-edges-and-surface-transitions.md
 - references/detail-purpose-and-function-audit.md
-
-- references/assembly-interface-contract-and-part-map.md
-- references/hard-surface-failure-diagnostics.md
-- references/gameplay-scale-and-part-legibility-tests.md
 - references/hard-surface-revision-acceptance-cards.md
+
 ## Acceptance gate
 
 The asset has a clear primary mass, coherent construction, consistent edge language, deliberate secondary details, and a readable silhouette. It looks polished because its forms and transitions are controlled—not because every surface is covered in detail.

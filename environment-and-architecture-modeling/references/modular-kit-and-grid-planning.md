@@ -1,80 +1,19 @@
-# Modular Kit and Grid Planning
+# Modular Kit & Grid Planning
 
-## Purpose
+## Module system
+Choose a base grid and families: floor, wall, corner, doorway, window, pillar, roof, stairs, trim, and transition pieces. Record dimensions, pivot convention, snap points, allowed rotations, and adjacency rules.
 
-Create reusable environment pieces that connect cleanly and support variation. Modular modelling is a design system: parts should fit together predictably without forcing the world to look repetitive.
+## Connection contract
+For every module edge specify alignment plane, grid increments, overlap/seam intent, thickness, corner/end-cap treatment, and supported neighbours. Avoid modules that fit only one exact arrangement unless deliberately bespoke.
 
-## 1. Define a module unit
+## Controlled variation
+Vary facade rhythm, height, openings, roof silhouette, and secondary trim while retaining shared dimensions and connection rules. Prefer designed variation to random offsets.
 
-Choose a repeatable unit based on the game's scale and construction needs. Use it to plan wall spans, floor panels, ceiling pieces, pillars, trim, and openings.
+## Seam tests
+Build sample straight runs, inside/outside corners, T-junctions, height changes, door/window swaps, and end caps. Inspect at gameplay distance and close range. Record gaps, overlaps, misalignment, and silhouette breaks.
 
-Record:
-- Unit width and height.
-- Wall thickness.
-- Floor/ceiling thickness.
-- Corner and end conditions.
-- Connection points.
-- Vertical alignment rules.
-- Allowed exceptions.
+## Kit release record
+Document module IDs, dimensions, snap rules, tested combinations, known exceptions, and unresolved seams.
 
-The unit is a coordination system, not a restriction that every building must follow.
-
-## 2. Build a complete kit, not only the centre piece
-
-A practical architectural kit may need:
-- Straight wall.
-- Inner and outer corner.
-- End cap.
-- Door opening.
-- Window opening.
-- Floor and ceiling.
-- Pillar or support.
-- Transition piece.
-- Roof edge or cap.
-- Stairs and railing segments.
-
-Identify missing transition pieces before large-scale assembly. Otherwise creators often hide gaps with random decorations.
-
-## 3. Connection contracts
-
-For each module, define:
-- Origin and orientation convention.
-- Exact mating edges.
-- Required overlap or flush alignment.
-- Height and thickness.
-- Pivot or placement anchor.
-- Whether the piece can be mirrored or rotated.
-- Which neighbouring modules are compatible.
-
-A module should not require hand-adjustment every time it is placed.
-
-## 4. Avoid visible repetition
-
-Introduce variation through:
-- Alternate window groupings.
-- Different roof silhouettes.
-- Controlled façade depth.
-- Selective trims and supports.
-- A few corner/end variants.
-- Large-scale massing differences.
-
-Keep the shared construction language consistent. Randomly changing every module destroys cohesion; repeating one exact wall section endlessly creates a mechanical grid appearance.
-
-## 5. Plan the kit around actual level needs
-
-List the rooms, routes, building types, and visual landmarks required by the experience. Build modules that solve those spaces. Avoid making a large generic kit that contains many parts the game never uses.
-
-## 6. Grid review
-
-Check:
-- Edges align without visible cracks.
-- Corners close correctly.
-- Heights are consistent.
-- Openings match door/window modules.
-- Floor and wall thicknesses agree.
-- Repeated trims meet without abrupt offsets.
-- Rotated pieces maintain the intended orientation.
-
-## 7. Kit acceptance test
-
-Assemble a small sample building using only the kit. Include straight walls, two corners, one opening, a floor/ceiling, and a roof transition. If the sample needs many corrective filler pieces, revise the module design before expanding the kit.
+## Gate
+A kit passes when standard modules connect predictably across tested combinations. One attractive arrangement does not prove modularity.

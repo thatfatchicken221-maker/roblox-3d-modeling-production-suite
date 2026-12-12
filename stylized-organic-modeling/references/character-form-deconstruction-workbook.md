@@ -1,51 +1,16 @@
-# Character Form Deconstruction Workbook — V2.0
+# Character & Organic Form Deconstruction
 
-## Goal
+## Identify the subject
+Record subject type, role, requested mood, style, camera distance, and pose. Identify three to five landmarks that make the subject recognisable.
 
-Translate a character reference into a readable, original stylized form. Preserve the character's intended identity while simplifying geometry for the target camera and game style.
+## Deconstruct volumes
+Separate primary masses (torso, head, body, trunk, main foliage mass), secondary forms (limbs, ears, wings, muzzle, branches, leaves, shell), and tertiary forms (facial features, grooves, facets, tips). Describe how each volume overlaps, attaches, or flows into its neighbour.
 
-## 1. Describe the character in one sentence
+## Abstract the reference
+Preserve gesture, balance, landmark placement, and volume flow while simplifying anatomy to fit the art style. Do not convert every contour line into a separate mesh. Mark hidden construction as inferred or unknown.
 
-Use role, body plan, main proportion, and signature landmark:
-> A [body plan] character with [main proportion], [distinctive head or body feature], and [recognisable secondary feature].
+## Pose and gesture
+Establish the action line and weight distribution before small parts. Check front, side, and three-quarter silhouettes. Avoid stiff symmetry unless requested.
 
-This description should work without mentioning clothing colours or tiny accessories.
-
-## 2. Create a mass inventory
-
-| Region | Primary mass | Landmark | Connection |
-|---|---|---|---|
-| Head | Main head volume | Hair/ears/horns/muzzle | Neck |
-| Torso | Chest and abdomen mass | Shoulder/waist silhouette | Neck/pelvis |
-| Pelvis | Hip mass | Waist shape | Legs |
-| Arms | Upper/lower limb masses | Hand shape | Shoulder/wrist |
-| Legs | Thigh/lower-leg masses | Foot shape | Hip/ankle |
-| Extras | Tail/wings/crest/etc. | Signature outline | Defined attachment |
-
-Not every character needs every region. Use the table to discover what matters rather than forcing anatomy that the design does not have.
-
-## 3. Prioritise three identity landmarks
-
-Choose at most a few dominant features that distinguish the character: head outline, hair/crest mass, eye spacing, ear/horn silhouette, torso outline, or signature appendage.
-
-If every region is equally exaggerated, no feature will dominate. Choose a clear hierarchy.
-
-## 4. Preserve attachment logic
-
-Even stylized characters need readable connections. Decide where limbs emerge, how the neck meets the torso, where a tail begins, and how large accessories attach. Simplify joints, but avoid accidental floating or unexplained overlaps.
-
-## 5. Pose-neutral check
-
-Review the character in a neutral standing or resting form before relying on a dramatic pose. A dynamic pose can make weak proportions look temporarily better. The underlying model still needs readable mass distribution.
-
-## 6. View matrix
-
-Check front, side, three-quarter, silhouette-only, and target gameplay camera. Use a Roblox avatar reference for approximate scale where relevant.
-
-## 7. Character design handoff
-
-Provide the body plan, proportion strategy, primary masses, three identity landmarks, attachment map, surface style, target scale, and features to simplify at gameplay distance.
-
-## Acceptance
-
-The character remains recognisable in silhouette, body masses connect clearly, identity landmarks have hierarchy, and proportions suit the target game style.
+## Output / gate
+Provide identity statement, landmark list, volume inventory, gesture line, observed evidence, assumptions, proportion notes, and approval views. Primary masses should communicate the subject before textures or small features.

@@ -103,7 +103,7 @@ Use this skill at the start of a new model or whenever the underlying design fee
 
 For each supplied image, state what it proves: silhouette, proportion, construction, surface style, scale, or a particular feature. Label findings **Observed**, **Inferred**, or **Unknown**. When a view is missing, do not invent its exact construction; propose a plausible design decision and mark it for approval.
 
-Use `references/form-deconstruction-workshop.md` to separate primary volumes, secondary structure, and negative shapes. Do not mistake every line in an illustration for a physical seam or separate mesh.
+Use `references/reference-analysis-and-design-brief.md` to separate primary volumes, secondary structure, and negative shapes. Do not mistake every line in an illustration for a physical seam or separate mesh.
 
 ### B. Write the form hypothesis
 
@@ -116,13 +116,13 @@ Before blockout, provide:
 - Intended Roblox avatar scale and camera distance.
 - Features deliberately omitted.
 
-Use `references/proportion-exaggeration-matrices.md` to select the one or two dimensions that should carry the design. Exaggeration must be deliberate and consistent.
+Use `references/proportion-and-scale-systems.md` to select the one or two dimensions that should carry the design. Exaggeration must be deliberate and consistent.
 
 ### C. Blockout and evaluate
 
 Create primary masses only. Review front, side, top where relevant, three-quarter, silhouette-only, and intended gameplay-camera views. Avoid decorative detail until the primary design reads.
 
-Use `references/silhouette-critique-and-revision-recipes.md` when the outline feels weak. Diagnose the symptom, choose one revision lever (scale, placement, shape, or removal), and compare the result under the same view.
+Use `references/silhouette-and-negative-space.md` when the outline feels weak. Diagnose the symptom, choose one revision lever (scale, placement, shape, or removal), and compare the result under the same view.
 
 ### D. Choose the next stage
 
@@ -184,19 +184,9 @@ Return the reference register and confidence audit, selected-variant decision re
 - references/reference-analysis-and-design-brief.md
 - references/proportion-and-scale-systems.md
 - references/silhouette-and-negative-space.md
-- references/shape-language-and-visual-hierarchy.md
-- references/blockout-and-iteration-critique.md
-- references/form-deconstruction-workshop.md
-- references/proportion-exaggeration-matrices.md
-- references/silhouette-critique-and-revision-recipes.md
-- references/reference-to-blockout-decision-matrix.md
-- references/camera-view-silhouette-test-lab.md
 - references/design-variation-and-originality-workbench.md
-
-- references/reference-coverage-and-confidence-audit.md
-- references/design-space-and-variant-selection-workbook.md
 - references/blockout-acceptance-test-cards.md
-- references/revision-change-control-and-handoff.md
+
 ## Acceptance gate
 
 The asset has a recognisable silhouette, believable or intentionally stylized proportions, clear primary masses, useful negative space, a coherent design language, and a blockout that reads at the intended Roblox camera distance. Do not approve a weak base form just because it has many details.

@@ -1,49 +1,19 @@
-# Connection and Support Logic Workbook — V3
+# Connection & Support Logic Workbook
 
-## Purpose
-Make a hard-surface assembly visually understandable. This workbook checks how parts meet, attach, support, or interact. It is a design review aid, not engineering certification.
+## Interface contract
+For every neighbouring pair, record what connects, connection type (continuous, attached, inset, overlap, socket, hinge, rail, bracket, or contact), alignment, approximate engagement, visible seam intent, and which part appears to carry or locate the other.
 
-## 1. Create a part register
+## Support and contact audit
+Identify how the prop rests, mounts, hangs, is held, or transfers its visible weight. Check foot placement, base footprint, bracket direction, grip placement, and contact patches. Supports should visibly connect to the mass they support.
 
-| Part | Role | Touches or connects to | Visible boundary | Review question |
-|---|---|---|---|---|
-| Main body | Primary identity and mass | Major modules | Shell edge | Does it carry the design? |
-| Support | Holds or locates a mass | Body and ground/mount | Bracket or base | Does it appear connected? |
-| Interface | Player-facing control or opening | Body and user/object | Recess or trim | Is its purpose readable? |
-| Cover/panel | Protects or separates a zone | Body or frame | Seam/overlap | Is the boundary intentional? |
+## Part boundaries
+Distinguish real gaps from surface lines, material breaks, insets, overlaps, trims, openings, and shadows. Give repeated boundaries consistent width and depth. Keep seams aligned across related parts.
 
-Adapt the register to the object. Do not add a part category just because the table contains it.
+## Assembly contract
+For each major component record role, position, host part, attachment method, visible edge, gap intent, and review view. Include moving parts only when the brief requires them.
 
-## 2. Choose the boundary type
+## Failure checks
+Look for floating details, supports that miss the body, inconsistent attachment thickness, impossible intersections, unclear orientation, misaligned seams, and removable-looking parts with no interface.
 
-- **Continuous surface:** no separate part is implied.
-- **Seam:** two parts meet without a deliberate gap.
-- **Overlap:** one part visibly sits over another.
-- **Inset:** a feature sits inside a recess.
-- **Joint:** two parts connect with a defined relationship.
-- **Opening:** empty space is required for access, view, or passage.
-- **Trim:** an edge is finished or framed.
-
-Avoid using the same dark line or narrow gap for every type. Geometry should communicate the intended relationship.
-
-## 3. Support and attachment review
-
-Ask what prevents the main mass from appearing to float, where the asset touches the floor/wall/player/mount, whether supports align with the mass they support, whether attachments connect to meaningful surfaces, whether connections disappear from key views, and whether the part still appears attached without accent colour.
-
-A toy-like design may simplify supports, but attachment logic should still look intentional.
-
-## 4. Interaction and clearance
-
-For any feature the player must reach, open, hold, or see, check that neighbouring forms do not block it. Keep handles, controls, openings, and access zones readable. Do not claim that a mechanism functions unless implemented and tested.
-
-## 5. Common defects
-
-- Floating attachment: add a clear mounting relationship or remove the part.
-- Paper-thin support: adjust thickness or simplify the shape.
-- Seam with no assembly logic: convert it to a surface break or remove it.
-- Overlap in the wrong direction: clarify which part sits over the other.
-- Confusing joint cluster: simplify the assembly hierarchy.
-- Decorative mechanism: remove it unless it serves the brief.
-
-## Handoff
-Return a part register, connection map, support notes, boundary-type choices, blocked interaction zones, and unresolved assumptions.
+## Gate
+The assembly should explain itself from multiple views. Visual construction logic does not prove physical strength, safety, or real-world function.

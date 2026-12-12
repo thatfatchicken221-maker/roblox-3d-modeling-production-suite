@@ -1,40 +1,22 @@
-# Design Variation and Originality Workbench — V3
+# Design Variation & Originality Workbench
 
-## Purpose
-Create an original asset informed by references without copying a distinctive branded design or drifting into random AI-generated decoration.
+## Lock the brief
+List non-negotiable functions, required features, scale, camera, style rules, and prohibited changes. Separate them from flexible design choices.
 
-## 1. Preserve design intent, not every surface feature
+## Choose meaningful variables
+Select two or three: proportion (wide/tall), mass distribution (centred/offset), silhouette (rounded/angular), construction (continuous/layered), or negative space (open/enclosed). Do not change everything at once.
 
-Identify what makes the reference useful: broad category and function, proportion family, main silhouette rhythm, shape language, major structural relationships, and one or two defining visual ideas. Do not reproduce a creator's unique logo, exact branded markings, proprietary character identity, or distinctive ornamental arrangement. Translate broad principles into a project-consistent design.
+## Build comparable variants
+Create two or three distinct blockouts. Keep camera, scale, background, and framing identical. Label each by its design idea, not by vague quality claims.
 
-## 2. Define a small design DNA
+## Score the options
+Rate 1–5 for identity, proportion, function, negative space, style fit, camera readability, and buildability. Add a short evidence note. A high average cannot hide failure in a mandatory feature.
 
-- Core identity:
-- Three shape-language words:
-- Main proportion rule:
-- Signature form feature:
-- Construction logic:
-- Details that must not appear:
+## Originality check
+Retain the broad principles requested by references, but create a distinct combination of silhouette landmarks, proportions, component arrangement, and surface rhythm. Do not copy logos, branding, or signature details.
 
-The final line prevents unwanted labels, random panels, invented logos, excessive greebles, or unrelated theme elements.
+## Decision record
+State selected variant, reasons, accepted trade-offs, rejected options, unresolved assumptions, and features marked locked / adjustable / open / excluded.
 
-## 3. Generate controlled alternatives
-
-| Variant | Change | Keep fixed |
-|---|---|---|
-| A — restrained | Simplify secondary forms | Identity and main proportion |
-| B — bold | Exaggerate one signature mass | Function and silhouette landmarks |
-| C — refined | Improve spacing and transitions | Main mass and style language |
-
-Do not change every variable at once. That makes it difficult to identify which decision improved the result.
-
-## 4. Score the alternatives
-
-Rate each from 1–5 for identity clarity, silhouette strength, project style fit, construction plausibility, gameplay readability, and originality relative to the supplied reference. Choose the strongest design, not the most complicated one. Record why it wins and which ideas from other variants should be discarded.
-
-## 5. Protect against generic decoration
-
-Reject a feature unless it contributes to function, construction, identity, scale, interaction, or the requested world theme. Do not add text, signs, serials, labels, logos, or decals unless the brief supplies the exact content and placement.
-
-## Handoff
-Provide the design DNA, three variation summaries, comparison scores, selected direction, rejected ideas, and remaining unknowns.
+## Gate
+Select a direction only when it fulfils the brief and reads clearly in matching comparison views.

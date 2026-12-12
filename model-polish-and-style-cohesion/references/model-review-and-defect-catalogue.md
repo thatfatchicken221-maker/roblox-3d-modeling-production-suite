@@ -1,55 +1,31 @@
-# Model Review and Defect Catalogue
+# Model Review & Defect Catalogue
 
-## Purpose
+## Set review conditions
+Record asset role, target camera, scale, lighting/background, related assets, and available views. Compare revisions with matching framing and scale.
 
-Identify modelling defects systematically and prioritise fixes by visual impact. Avoid vague feedback such as "looks off" without naming the cause.
+## Review priority
+1. Recognition and silhouette.
+2. Proportion and mass distribution.
+3. Structural clarity and connections.
+4. Edge and surface transitions.
+5. Secondary-form hierarchy.
+6. Detail density and camera readability.
+7. Asset-family fit.
+8. Minor cleanup.
 
-## 1. Silhouette defects
+## Severity
+- **Critical:** blocks recognition, use, route, or required function.
+- **Major:** strongly harms proportion, construction clarity, or gameplay readability.
+- **Minor:** visible flaw with limited impact.
+- **Polish:** small, low-impact refinement.
 
-- **Unclear identity:** overall outline does not communicate the object.
-- **Tangency:** unrelated outlines nearly touch and merge visually.
-- **Weak landmark:** defining feature is too small or hidden.
-- **Uneven mass:** one region dominates without design intent.
-- **Unwanted thin feature:** an important part becomes a fragile line at gameplay scale.
+A high average score cannot cancel a critical defect.
 
-## 2. Construction defects
+## Describe defects
+Use **view + symptom + impact + likely cause**. Example: "Side view — support appears disconnected — prop reads as floating — attachment volume too narrow." Avoid vague requests to "make it better."
 
-Floating details with no visible connection; inconsistent thickness between related parts; unsupported overhangs; panel seams that stop arbitrarily; openings with unclear depth or edge treatment; overlapping forms that create unintended lumps; and supports that do not meet the part they appear to support.
+## Revision loop
+Record root defect, proposed change, expected benefit, adjacent features at risk, before/after evidence, and actual result. Re-check affected and neighbouring views.
 
-## 3. Surface defects
-
-Pinching, unexpected shading patches, jagged or noisy contour, inconsistent bevel width, sliver faces or awkward transitions, uneven facet scale, and flat surfaces subdivided without reason.
-
-## 4. Style defects
-
-Mixed edge language, inconsistent detail density, random decorative parts, too many unrelated shape motifs, overly realistic detail in a simplified game style, and inconsistent proportions across a set.
-
-## 5. Gameplay defects
-
-Unreadable model at normal camera distance, important feature hidden from common views, model blending into the background, scale conflict with avatar or surrounding props, decorative geometry blocking navigation or interaction, or small interaction features too tiny to recognise.
-
-## 6. Prioritise defects
-
-1. Gameplay obstruction or major readability issue.
-2. Silhouette and proportion.
-3. Structural construction.
-4. Surface transitions and shading.
-5. Style consistency.
-6. Tertiary detail cleanup.
-
-## 7. Defect report template
-
-~~~text
-ASSET / VERSION:
-VIEW / CAMERA:
-DEFECT CATEGORY:
-LOCATION ON MODEL:
-OBSERVED PROBLEM:
-WHY IT MATTERS:
-PROPOSED REVISION:
-EXPECTED VISUAL CHANGE:
-RETEST VIEW:
-STATUS:
-~~~
-
-A useful defect report is specific, reproducible, and connected to the asset's intended use.
+## Gate
+Fix high-impact silhouette and construction defects before surface polish. Review only what was actually inspected.

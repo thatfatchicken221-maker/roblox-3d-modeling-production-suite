@@ -107,7 +107,7 @@ Use `references/creature-appendage-and-attachment-design.md` for tails, wings, e
 
 ### D. Choose one surface family
 
-Use the V1 low-poly surface guide together with `references/organic-surface-and-facet-recipes.md`. Decide whether the asset uses broad smooth volumes, large planar facets, layered masses, tapered forms, or a controlled hybrid. Facets should follow the direction of the form rather than appear random.
+Use the V1 low-poly surface guide together with `references/organic-model-acceptance-test-cards.md`. Decide whether the asset uses broad smooth volumes, large planar facets, layered masses, tapered forms, or a controlled hybrid. Facets should follow the direction of the form rather than appear random.
 
 ### E. Test identity at gameplay size
 
@@ -170,22 +170,12 @@ Return an identity-landmark map, proportion audit, attachment diagnostics, surfa
 
 ## Required references
 
-- references/stylized-character-proportions.md
-- references/organic-form-and-anatomy-abstraction.md
-- references/creature-and-fantasy-form-design.md
-- references/foliage-and-natural-asset-clusters.md
-- references/low-poly-surface-rhythm.md
 - references/character-form-deconstruction-workbook.md
+- references/stylized-character-proportions.md
 - references/creature-appendage-and-attachment-design.md
-- references/organic-surface-and-facet-recipes.md
-- references/organic-volume-flow-and-junction-atlas.md
-- references/character-identity-and-feature-priority-workbook.md
-- references/foliage-and-organic-cluster-composition-recipes.md
-
-- references/identity-landmark-and-proportion-audit.md
-- references/organic-volume-attachment-diagnostics.md
-- references/surface-rhythm-and-variation-workbook.md
+- references/foliage-and-natural-asset-clusters.md
 - references/organic-model-acceptance-test-cards.md
+
 ## Acceptance gate
 
 The model has an intentional silhouette, coherent proportions, readable organic landmarks, controlled volume transitions, and a consistent surface language. It should feel stylized by design, not unfinished through lack of detail.

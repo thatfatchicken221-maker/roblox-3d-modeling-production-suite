@@ -1,44 +1,23 @@
-# Detail Purpose and Function Audit — V3
+# Detail Purpose & Function Audit
 
-## Purpose
-Stop detail creep. Every visible feature must justify its presence through function, construction, identity, scale, interaction, or requested storytelling.
+## Detail hierarchy
+1. Primary body and silhouette.
+2. Secondary construction, supports, modules, controls, openings, and grips.
+3. Tertiary seams, fasteners, grooves, labels, trim, and accents.
 
-## 1. Audit one feature at a time
+The primary form must work before detail is added.
 
-| Feature | Intended purpose | Evidence/brief support | Visible at target camera? | Decision |
-|---|---|---|---|---|
-| Handle/control | Interaction | Brief or reference | Yes/No | Keep / revise / remove |
-| Panel/seam | Construction | Assembly relationship | Yes/No | Keep / revise / remove |
-| Vent/opening | Function or identity | Explicit design rationale | Yes/No | Keep / revise / remove |
-| Graphic/text | Exact required communication | User-supplied wording | Yes/No | Keep / revise / remove |
+## Purpose test
+Every feature must serve at least one purpose: function/affordance, structural explanation, material distinction, scale cue, recognition/focal emphasis, or world-consistent storytelling. Remove or justify features with no clear role.
 
-If the purpose column cannot be completed meaningfully, the feature is probably unnecessary.
+## Panel breakup
+Use panels to explain housing, access, modularity, material changes, or form hierarchy. Align repeated panel logic; keep border width, inset depth, overlap, and spacing consistent. Do not turn every flat surface into a panel.
 
-## 2. Apply the five-question test
+## Camera audit
+Inspect close, normal, and far views. Remove details that disappear, merge into noise, or compete with the focal form. Keep function-critical controls and openings obvious.
 
-1. Does it support the brief?
-2. Does it clarify how the object is used or assembled?
-3. Does it strengthen identity or scale?
-4. Can the player see it at the intended distance?
-5. Does it fit the project's design language?
+## Text and visual noise
+Avoid random greebles, gibberish signs, meaningless serials, decorative holes, fake vents, arbitrary screws, and floating parts. Include logos or readable text only when explicitly required and supplied.
 
-A feature should satisfy at least one strong purpose and should not create a larger readability or cohesion problem.
-
-## 3. Decide the treatment
-
-- Keep: necessary, clear, and style-consistent.
-- Simplify: useful idea, excessive geometry.
-- Enlarge: important but unreadable at gameplay distance.
-- Merge: duplicates another feature's purpose.
-- Remove: unsupported, decorative noise, or visually harmful.
-
-## 4. Text and graphic policy
-
-Do not invent signs, labels, logos, serial numbers, warning text, brand marks, or gibberish decals. Only use text when the brief explicitly requires it and supplies or approves the exact wording. Keep graphics secondary unless the asset is specifically graphic-driven.
-
-## 5. Repetition multiplier
-
-Review one instance and a realistic group. Repeated details multiply visual noise. Reduce small accents on repeated modules if the combined result overwhelms the main form.
-
-## Output
-Return kept, simplified, enlarged, merged, and removed features, with a one-line reason for every decision. Do not add replacement detail merely to fill the space left by removed parts.
+## Gate
+Every detail must earn its place. If the model feels weak, hide tertiary details and fix the primary mass, construction, or edge language first.

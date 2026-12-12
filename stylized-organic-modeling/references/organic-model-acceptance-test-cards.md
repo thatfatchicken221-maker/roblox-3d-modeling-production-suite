@@ -1,61 +1,24 @@
-# Organic Model Acceptance Test Cards — V4
+# Organic Model Acceptance Test Cards
 
-## Purpose
+Mark each card **PASS**, **NOTES**, **HOLD**, or **REVISE**:
+1. Identity landmarks remain recognisable.
+2. Primary masses read before small features.
+3. Proportions fit the brief and chosen style.
+4. Pose or gesture communicates the intended action.
+5. Appendages have clear roots and coherent taper.
+6. Junctions avoid pinching, lumps, and accidental gaps.
+7. Negative spaces remain visible from key views.
+8. Surface rhythm is consistent, not noisy.
+9. Repeated clusters vary without losing cohesion.
+10. The model reads at intended gameplay distance.
 
-Check identity, connected volume, surface rhythm, and camera readability before calling a stylised organic model complete.
+## Surface review
+Inspect smooth transitions or facets as appropriate. Look for abrupt changes, inconsistent facet scale, noisy repetition, overly thin forms, and tangencies. Surface detail should reinforce the underlying volume.
 
-## Test A — Identity silhouette
+## Defect log
+Record view, symptom, likely cause, severity, proposed revision, and result. Fix identity and large-volume problems before small polish.
 
-Hide surface detail and inspect front, side, three-quarter, and thumbnail views.
+## Handoff
+Include identity statement, proportion map, volume/attachment plan, style rules, acceptance results, reference assumptions, unresolved issues, and honest visual-review status.
 
-**Pass:** the subject's intended category and signature landmarks remain recognisable.
-
-**Fail:** revisit body plan, proportions, or signature feature placement.
-
-## Test B — Connected volumes
-
-Inspect the major masses and all major appendages.
-
-**Pass:** each connection or intentional separation has a clear origin, direction, and contour.
-
-**Fail:** correct weak joins, abrupt thickness changes, accidental intersections, and near-tangencies.
-
-## Test C — Balance and contact
-
-Inspect the subject in its intended neutral pose or growth form.
-
-**Pass:** contact points and mass distribution communicate the intended stability, movement, or growth direction.
-
-**Fail:** revisit mass placement, appendage direction, or the ground-contact strategy. This visual check does not prove rigging or physical simulation.
-
-## Test D — Surface family
-
-Inspect broad surfaces and repeated clusters.
-
-**Pass:** facet direction, smoothness, layering, or tapering follows a consistent rule.
-
-**Fail:** remove noisy surface variation and re-establish the dominant form flow.
-
-## Test E — Gameplay-distance identity
-
-Inspect at close, normal gameplay, and thumbnail scale.
-
-**Pass:** identity anchors remain; details that vanish do not dominate the design process.
-
-**Fail:** simplify minor features while preserving key proportions and silhouette landmarks.
-
-## Result sheet
-
-| Test | Status | Evidence / correction |
-|---|---|---|
-| Identity silhouette | | |
-| Connected volumes | | |
-| Balance / contact | | |
-| Surface family | | |
-| Gameplay readability | | |
-
-Use PASS, PASS WITH NOTES, HOLD, or REVISE. Record rigging, deformation, animation, textures, and runtime behaviour as separate technical work when they are outside the test performed.
-
-## Acceptance gate
-
-A model passes when identity, volume flow, and surface rhythm are deliberately designed and readable at the target camera distance. A clean close-up alone is insufficient.
+A clean render is not proof of a sound mesh, rig, deformation, collision, or Roblox runtime behaviour.
