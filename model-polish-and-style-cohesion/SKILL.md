@@ -3,7 +3,7 @@ name: model-polish-and-style-cohesion
 description: Review and refine Roblox 3D models through detail hierarchy, geometric storytelling, style cohesion, gameplay-scale readability, visual defect detection, and evidence-based quality gates.
 ---
 
-# Model Polish & Style Cohesion — V3.0
+# Model Polish & Style Cohesion — V4.0
 
 ## Mission
 
@@ -149,6 +149,25 @@ Use the V3 evidence template. Separate design review, visual inspection, applica
 
 Return a severity-ranked issue register, family consistency sheet, before/after evidence references where available, ordered fix list, accepted trade-offs, unresolved risks, and final status with explicit test coverage.
 
+## V4 production protocol
+
+V4 turns visual polish into a documented review and release decision. A high average score must never hide a critical failure.
+
+### Gate 1 — Evidence-backed scorecard
+Score identity, proportion, construction, detail hierarchy, surface quality, camera readability, style fit, and revision quality. Attach a view or observation to each score. Add a separate severity rating for critical, major, minor, and polish issues.
+
+### Gate 2 — Asset-family contract
+Write the rules that should be shared across the set: proportion language, edge character, thickness, support logic, detail density, repeated motifs, and text/graphic policy. Record deliberate exceptions so cohesion does not force every asset into the same silhouette.
+
+### Gate 3 — Revision and regression
+For each change, identify the root defect, proposed fix, expected benefit, and features at risk. Compare matching before/after views and inspect the affected silhouette, openings, joins, scale, and family style. Mark unchecked risks as unverified, not passed.
+
+### Gate 4 — Honest release handoff
+Separate design review, visual inspection, authoring-application check, technical validation, and Roblox in-experience test. State exactly what was tested, under which conditions, and what remains outstanding. A clean render does not prove runtime readiness.
+
+### Required V4 deliverables
+Return the evidence-based scorecard, severity-ranked defect list, family style contract, revision/regression log, accepted trade-offs, test coverage record, and final status: approved for next workflow, visually approved, conditionally approved, hold, or not validated.
+
 ## Required references
 
 - references/detail-hierarchy-and-frequency.md
@@ -163,6 +182,10 @@ Return a severity-ranked issue register, family consistency sheet, before/after 
 - references/asset-family-style-consistency-matrix.md
 - references/final-review-evidence-and-handoff-template.md
 
+- references/evidence-based-visual-review-scorecard.md
+- references/asset-family-style-contract-workbook.md
+- references/revision-regression-and-risk-log.md
+- references/release-handoff-and-test-coverage-record.md
 ## Acceptance gate
 
 The model reads at the intended scale, has consistent geometry language, contains no distracting construction defects, uses details with a purpose, and fits the surrounding game art direction. Record unresolved issues instead of calling an unverified model finished.
