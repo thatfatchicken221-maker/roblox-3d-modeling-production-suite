@@ -1,6 +1,6 @@
-# Roblox 3D Modeling Production Suite V1.0
+# Roblox 3D Modeling Production Suite V2.0
 
-**R3DMP V1.0 · Geometry craft and visual-design edition**
+**R3DMP V2.0 · Geometry craft and visual-design edition**
 
 A standalone five-skill collection for planning, shaping, building, and refining original 3D models for Roblox experiences. It focuses on the craft of modelling: form, silhouette, proportion, shape language, structure, surface transitions, modular environments, organic forms, and visual polish.
 
@@ -27,7 +27,18 @@ This pack is deliberately separate from the Roblox Blender Production Suite. It 
 
 ## Skill structure
 
-Each skill contains one `SKILL.md` and five skill-local Markdown references. The repository contains exactly five Agent Skills. The root README and reference index are documentation, not extra skills.
+Each skill contains one `SKILL.md` and eight skill-local Markdown references. The repository still contains exactly five Agent Skills. The repository contains exactly five Agent Skills. The root README and reference index are documentation, not extra skills.
+
+## What's new in V2.0
+
+- Strengthened all five skill instructions with specialist production protocols and clearer scope boundaries.
+- Added three deep, task-specific references to each skill (15 new references; 40 skill-local references total).
+- Added form deconstruction, proportion/exaggeration matrices, and silhouette diagnosis.
+- Added functional prop construction recipes, parting-line logic, and a hard-surface diagnostic atlas.
+- Added level greyboxing, modular-kit variation, and environment detail-density planning.
+- Added character-form deconstruction, appendage attachment design, and organic surface/facet recipes.
+- Added asset-family style guides, evidence-based critique, and camera-distance detail budgeting.
+- Preserved exactly five skill folders and Markdown-only compatibility.
 
 ## How to use the pack
 
@@ -61,7 +72,7 @@ Use both packs together when creating Blender assets for Roblox. Keep their resp
 
 ## Reference library
 
-Start at [references/README.md](references/README.md) for the shared index and the five reference documents inside each skill.
+Start at [references/README.md](references/README.md) for the shared index and the eight skill-local reference documents inside each skill.
 
 ---
 **Independent project:** not an official Roblox, Blender, or Anthropic product.
