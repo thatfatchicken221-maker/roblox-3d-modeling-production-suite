@@ -3,7 +3,7 @@ name: model-polish-and-style-cohesion
 description: Review and refine Roblox 3D models through detail hierarchy, geometric storytelling, style cohesion, gameplay-scale readability, visual defect detection, and evidence-based quality gates.
 ---
 
-# Model Polish & Style Cohesion — V1.0
+# Model Polish & Style Cohesion — V2.0
 
 ## Mission
 
@@ -80,6 +80,36 @@ Fix issues in this order:
 
 Do not spend time polishing tertiary detail while a primary proportion problem remains.
 
+## V2 production protocol
+
+Use this skill after a model or asset family has a stable primary form. It is the final geometry-design reviewer, not a substitute for technical export validation, UV/material work, or Roblox runtime testing.
+
+### A. Establish family rules
+
+Use `references/asset-family-style-guide-template.md` to record shared shape language, edge treatment, proportions, thickness logic, detail density, repeated motifs, and allowed exceptions. Compare related assets side by side. Cohesion means shared design rules, not identical silhouettes.
+
+### B. Critique with evidence
+
+Use `references/model-critique-and-revision-workflow.md` to convert vague comments into specific defects. Capture the same view before and after. Prioritise recognition, silhouette, proportion, connection logic, surface quality, and style fit—in that order unless a gameplay obstruction is more urgent.
+
+### C. Allocate details to the camera
+
+Use `references/camera-distance-and-detail-budget-workshop.md` with the V1 Roblox readability guide. Classify each asset by role and test close, normal, far, and thumbnail views as relevant. Review one copy and a realistic repeated group; detail that works once may become noise when repeated.
+
+### D. Run a remove / clarify / harmonise pass
+
+- **Remove:** random greebles, unsupported details, accidental overlaps, and invisible geometry.
+- **Clarify:** weak silhouettes, confusing connections, thin parts, and ambiguous negative spaces.
+- **Harmonise:** edge character, thickness, proportion families, and detail density across the asset set.
+
+### E. Record the result honestly
+
+Distinguish visual review from technical validation. A model is not proven Roblox-ready by a clean render or a completed checklist alone. Record untested conditions and unresolved defects.
+
+### Required output
+
+Return a family style sheet, defect list with severity, close/normal/far camera review, recommended revisions in priority order, accepted trade-offs, and an explicit visual-review status.
+
 ## Required references
 
 - references/detail-hierarchy-and-frequency.md
@@ -87,6 +117,9 @@ Do not spend time polishing tertiary detail while a primary proportion problem r
 - references/model-review-and-defect-catalogue.md
 - references/roblox-readability-and-visual-budget.md
 - references/portfolio-quality-final-pass.md
+- references/asset-family-style-guide-template.md
+- references/model-critique-and-revision-workflow.md
+- references/camera-distance-and-detail-budget-workshop.md
 
 ## Acceptance gate
 
