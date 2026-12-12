@@ -1,10 +1,10 @@
-# 3D Modeling Reference Library — V1.0
+# 3D Modeling Reference Library — V2.0
 
-Companion reference index for **Roblox 3D Modeling Production Suite V1.0**. These documents focus on design and geometry decisions: proportions, silhouettes, construction, spatial form, organic shape, and model quality. They are not Blender operation guides, UV/texture manuals, rigging tutorials, or export instructions.
+Companion reference index for **Roblox 3D Modeling Production Suite V2.0**. These documents focus on design and geometry decisions: proportions, silhouettes, construction, spatial form, organic shape, and model quality. They are not Blender operation guides, UV/texture manuals, rigging tutorials, or export instructions.
 
 ## Skill-local reference bundles
 
-Each of the five skills contains five Markdown references.
+Each of the five skills contains eight Markdown references (40 total).
 
 ### 1. Form & Silhouette Design
 - [Reference Analysis and Design Brief](../form-and-silhouette-design/references/reference-analysis-and-design-brief.md)
@@ -12,6 +12,9 @@ Each of the five skills contains five Markdown references.
 - [Silhouette and Negative Space](../form-and-silhouette-design/references/silhouette-and-negative-space.md)
 - [Shape Language and Visual Hierarchy](../form-and-silhouette-design/references/shape-language-and-visual-hierarchy.md)
 - [Blockout and Iteration Critique](../form-and-silhouette-design/references/blockout-and-iteration-critique.md)
+- [Form Deconstruction Workshop](../form-and-silhouette-design/references/form-deconstruction-workshop.md)
+- [Proportion and Exaggeration Matrices](../form-and-silhouette-design/references/proportion-exaggeration-matrices.md)
+- [Silhouette Critique and Revision Recipes](../form-and-silhouette-design/references/silhouette-critique-and-revision-recipes.md)
 
 ### 2. Hard-Surface Asset Modeling
 - [Primitive to Primary Form](../hard-surface-asset-modeling/references/primitive-to-primary-form.md)
@@ -19,6 +22,9 @@ Each of the five skills contains five Markdown references.
 - [Mechanical Assembly and Panel Breakup](../hard-surface-asset-modeling/references/mechanical-assembly-and-panel-breakup.md)
 - [Topology and Surface Flow](../hard-surface-asset-modeling/references/topology-and-surface-flow.md)
 - [Prop Design Patterns](../hard-surface-asset-modeling/references/prop-design-patterns.md)
+- [Functional Prop Construction Recipes](../hard-surface-asset-modeling/references/functional-prop-construction-recipes.md)
+- [Parting Lines and Assembly Logic](../hard-surface-asset-modeling/references/parting-lines-and-assembly-logic.md)
+- [Hard-Surface Diagnostic Atlas](../hard-surface-asset-modeling/references/hard-surface-diagnostic-atlas.md)
 
 ### 3. Environment & Architecture Modeling
 - [Modular Kit and Grid Planning](../environment-and-architecture-modeling/references/modular-kit-and-grid-planning.md)
@@ -26,6 +32,9 @@ Each of the five skills contains five Markdown references.
 - [Interior Space and Player Scale](../environment-and-architecture-modeling/references/interior-space-and-player-scale.md)
 - [Terrain, Rocks, and Natural Clusters](../environment-and-architecture-modeling/references/terrain-rocks-and-natural-clusters.md)
 - [Environmental Composition and Landmarks](../environment-and-architecture-modeling/references/environmental-composition-and-landmarks.md)
+- [Level Blockout and Spatial Flow](../environment-and-architecture-modeling/references/level-blockout-and-spatial-flow.md)
+- [Modular Kit Variation Cookbook](../environment-and-architecture-modeling/references/modular-kit-variation-cookbook.md)
+- [Environment Detail Density Map](../environment-and-architecture-modeling/references/environment-detail-density-map.md)
 
 ### 4. Stylized & Organic Modeling
 - [Stylized Character Proportions](../stylized-organic-modeling/references/stylized-character-proportions.md)
@@ -33,6 +42,9 @@ Each of the five skills contains five Markdown references.
 - [Creature and Fantasy Form Design](../stylized-organic-modeling/references/creature-and-fantasy-form-design.md)
 - [Foliage and Natural Asset Clusters](../stylized-organic-modeling/references/foliage-and-natural-asset-clusters.md)
 - [Low-Poly Surface Rhythm](../stylized-organic-modeling/references/low-poly-surface-rhythm.md)
+- [Character Form Deconstruction Workbook](../stylized-organic-modeling/references/character-form-deconstruction-workbook.md)
+- [Creature Appendage and Attachment Design](../stylized-organic-modeling/references/creature-appendage-and-attachment-design.md)
+- [Organic Surface and Facet Recipes](../stylized-organic-modeling/references/organic-surface-and-facet-recipes.md)
 
 ### 5. Model Polish & Style Cohesion
 - [Detail Hierarchy and Frequency](../model-polish-and-style-cohesion/references/detail-hierarchy-and-frequency.md)
@@ -40,6 +52,10 @@ Each of the five skills contains five Markdown references.
 - [Model Review and Defect Catalogue](../model-polish-and-style-cohesion/references/model-review-and-defect-catalogue.md)
 - [Roblox Readability and Visual Budget](../model-polish-and-style-cohesion/references/roblox-readability-and-visual-budget.md)
 - [Portfolio-Quality Final Pass](../model-polish-and-style-cohesion/references/portfolio-quality-final-pass.md)
+
+## V2.0 additions
+
+Each skill now has a specialist production protocol that tells the agent when to use the V2 references and what deliverables to produce. V2 references add diagnostic tables, case-based construction recipes, revision workflows, and gameplay-camera review rules.
 
 ## Recommended cross-skill workflow
 
@@ -60,3 +76,6 @@ For a large environment, use Form & Silhouette Design for the landmark language,
 - Record unresolved limitations rather than claiming the model has been tested when it has not.
 
 **Scope note:** Blender-specific modelling operations, UVs, materials, rigging, animation, and export optimisation remain in the separate Blender Production Suite.
+- [Asset Family Style Guide Template](../model-polish-and-style-cohesion/references/asset-family-style-guide-template.md)
+- [Model Critique and Revision Workflow](../model-polish-and-style-cohesion/references/model-critique-and-revision-workflow.md)
+- [Camera Distance and Detail Budget Workshop](../model-polish-and-style-cohesion/references/camera-distance-and-detail-budget-workshop.md)
