@@ -3,7 +3,7 @@ name: form-and-silhouette-design
 description: Translate Roblox game briefs and visual references into distinctive 3D forms using proportion systems, silhouette design, negative space, shape language, and iterative blockouts.
 ---
 
-# Form & Silhouette Design — V1.0
+# Form & Silhouette Design — V2.0
 
 ## Mission
 
@@ -95,6 +95,43 @@ Provide:
 - Features that must remain readable in-game.
 - Open questions for the modelling implementation.
 
+## V2 production protocol
+
+Use this skill at the start of a new model or whenever the underlying design feels generic, poorly proportioned, or difficult to recognise. Do not jump straight to surface detailing.
+
+### A. Build a reference evidence board
+
+For each supplied image, state what it proves: silhouette, proportion, construction, surface style, scale, or a particular feature. Label findings **Observed**, **Inferred**, or **Unknown**. When a view is missing, do not invent its exact construction; propose a plausible design decision and mark it for approval.
+
+Use `references/form-deconstruction-workshop.md` to separate primary volumes, secondary structure, and negative shapes. Do not mistake every line in an illustration for a physical seam or separate mesh.
+
+### B. Write the form hypothesis
+
+Before blockout, provide:
+- One-sentence object grammar.
+- Main mass and two to five important secondary volumes.
+- Key silhouette landmarks.
+- Important negative spaces.
+- Master proportion unit and relative dimensions.
+- Intended Roblox avatar scale and camera distance.
+- Features deliberately omitted.
+
+Use `references/proportion-exaggeration-matrices.md` to select the one or two dimensions that should carry the design. Exaggeration must be deliberate and consistent.
+
+### C. Blockout and evaluate
+
+Create primary masses only. Review front, side, top where relevant, three-quarter, silhouette-only, and intended gameplay-camera views. Avoid decorative detail until the primary design reads.
+
+Use `references/silhouette-critique-and-revision-recipes.md` when the outline feels weak. Diagnose the symptom, choose one revision lever (scale, placement, shape, or removal), and compare the result under the same view.
+
+### D. Choose the next stage
+
+Approve the form when recognition, proportions, scale, and primary negative spaces are stable. Hand the approved design to Hard-Surface Asset Modeling, Environment & Architecture Modeling, or Stylized & Organic Modeling as appropriate.
+
+### Required output
+
+Return a concise design brief, evidence/assumption record, volume inventory, proportion sheet, silhouette notes, blockout critique, and unresolved decisions. Do not claim a rendered or tested model exists unless it has actually been created and inspected.
+
 ## Required references
 
 - references/reference-analysis-and-design-brief.md
@@ -102,6 +139,9 @@ Provide:
 - references/silhouette-and-negative-space.md
 - references/shape-language-and-visual-hierarchy.md
 - references/blockout-and-iteration-critique.md
+- references/form-deconstruction-workshop.md
+- references/proportion-exaggeration-matrices.md
+- references/silhouette-critique-and-revision-recipes.md
 
 ## Acceptance gate
 
