@@ -3,7 +3,7 @@ name: stylized-organic-modeling
 description: Design and model stylized characters, creatures, plants, and organic Roblox assets using proportion abstraction, anatomy landmarks, appealing silhouettes, volume flow, controlled asymmetry, and coherent low-poly or smooth surface rhythm.
 ---
 
-# Stylized & Organic Modeling — V3.0
+# Stylized & Organic Modeling — V4.0
 
 ## Mission
 
@@ -149,6 +149,25 @@ Review front, side, three-quarter, silhouette-only, thumbnail, and gameplay-came
 
 Return an identity statement, landmark priority list, mass and attachment map, proportion strategy, surface-family rules, cluster plan where relevant, camera-view critique, and list of simplified or omitted features. State clearly when rigging, deformation, animation, or texture authoring is outside this skill's scope.
 
+## V4 production protocol
+
+V4 protects identity while controlling connected volumes, repeated forms, and surface rhythm. Stylisation must be deliberate and consistent rather than noisy or generic.
+
+### Gate 1 — Identity map
+Write an identity statement and map the subject's key landmarks, proportion relationships, attachment zones, and contact areas. Mark each feature as required, simplifiable, optional, or excluded. Separate visible reference evidence from inferred anatomy or growth structure.
+
+### Gate 2 — Connected-volume review
+For each major appendage or mass, define origin, direction, root thickness, taper, overlap, and intended contour. Diagnose detached-looking parts, abrupt thickness changes, accidental intersections, missing negative spaces, and near-tangencies before surface polish.
+
+### Gate 3 — Surface and cluster system
+Choose one dominant surface family: broad smooth volumes, deliberate facets, layered masses, tapered forms, or a controlled hybrid. For repeated organic details, define growth flow, size and angle ranges, spacing, overlap, and quiet areas. Variation should support a parent rhythm rather than look random.
+
+### Gate 4 — Identity acceptance
+Run the V4 test cards for silhouette identity, connected volumes, balance/contact, surface-family consistency, and gameplay-distance readability. After a major proportion change, repeat the identity comparison from the same views.
+
+### Required V4 deliverables
+Return an identity-landmark map, proportion audit, attachment diagnostics, surface-rhythm rules, cluster variation sheet where relevant, multi-view test results, and a list of technical work such as rigging or deformation that remains outside this skill.
+
 ## Required references
 
 - references/stylized-character-proportions.md
@@ -163,6 +182,10 @@ Return an identity statement, landmark priority list, mass and attachment map, p
 - references/character-identity-and-feature-priority-workbook.md
 - references/foliage-and-organic-cluster-composition-recipes.md
 
+- references/identity-landmark-and-proportion-audit.md
+- references/organic-volume-attachment-diagnostics.md
+- references/surface-rhythm-and-variation-workbook.md
+- references/organic-model-acceptance-test-cards.md
 ## Acceptance gate
 
 The model has an intentional silhouette, coherent proportions, readable organic landmarks, controlled volume transitions, and a consistent surface language. It should feel stylized by design, not unfinished through lack of detail.
