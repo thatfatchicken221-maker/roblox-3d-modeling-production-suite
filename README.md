@@ -1,72 +1,64 @@
-# Roblox 3D Modeling Production Suite V3.0
+# Roblox 3D Modeling Production Suite V4.0
 
-**R3DMP V3.0 · Reference-led modelling craft and production review**
+**R3DMP V4.0 · Reference-led modelling craft, production gates, and evidence-based review**
 
-A five-skill Agent Skills collection for planning, shaping, constructing, and refining original 3D models for Roblox experiences. V3 strengthens the path from visual reference to deliberate geometry: evidence capture, design DNA, silhouette proof, construction logic, player-scale environment design, organic volume flow, and evidence-based quality review.
+A five-skill Agent Skills collection for planning, shaping, constructing, and refining original 3D models for Roblox experiences. V4 strengthens the complete path from reference evidence to design approval, specialist construction, gameplay-scale review, controlled revision, and honest handoff.
 
-This pack stays separate from the Roblox Blender Production Suite. It explains **what the model should be and why its forms work**. It does not replace Blender software instructions, UV and material workflows, rigging, animation, or export optimisation.
+This pack stays separate from the Roblox Blender Production Suite. It explains **what the model should be and why its forms work**. It does not replace Blender software instructions, UV and material workflows, rigging, animation, or technical export procedures.
 
 ## The five skills
 
-1. **form-and-silhouette-design** — translate references into a measurable form hypothesis, distinctive silhouette, controlled design variations, and approved blockout brief.
-2. **hard-surface-asset-modeling** — design clear assemblies, part connections, support logic, edge profiles, and purposeful details.
-3. **environment-and-architecture-modeling** — plan player journeys, readable landmarks, modular architecture, player scale, and camera clearance.
-4. **stylized-organic-modeling** — preserve identity through proportion, connected volumes, appendage junctions, and controlled organic clusters.
-5. **model-polish-and-style-cohesion** — prioritise defects, harmonise asset families, compare revisions, and report validation honestly.
+1. **form-and-silhouette-design** — translate briefs and references into evidence-backed proportions, distinctive silhouettes, controlled variants, and approved blockouts.
+2. **hard-surface-asset-modeling** — design clear assemblies, part interfaces, supports, edge profiles, and purposeful details.
+3. **environment-and-architecture-modeling** — plan player journeys, landmarks, modular architecture, spatial flow, and avatar/camera clearance.
+4. **stylized-organic-modeling** — preserve identity through proportion, connected volumes, appendage design, and controlled surface rhythm.
+5. **model-polish-and-style-cohesion** — prioritise defects, score visual quality, harmonise asset families, track regressions, and produce truthful release handoffs.
 
-## V3 production principles
+## What's new in V4.0
 
-- **Reference evidence first:** distinguish observed facts, reasonable inference, and unknown information.
-- **Primary form before decoration:** prove silhouette, proportion, and mass distribution before adding small detail.
-- **One clear design language:** use deliberate form, edge, thickness, and detail rules across related assets.
-- **Every part earns its place:** geometry must support function, construction, identity, scale, interaction, or the requested theme.
-- **No invented visual clutter:** do not add random greebles, signs, logos, labels, serials, or gibberish text unless explicitly required and approved.
-- **Roblox camera is the judge:** review the model at actual player scale and expected gameplay distance.
-- **Evidence over claims:** separate a design plan, visual review, authoring-application check, and in-experience test.
-- **Preserve useful work:** revise the weakest proven issue instead of rebuilding or decorating without cause.
+- Added a V4 production protocol to all five skills while preserving the V1–V3 foundations.
+- Added **four new specialist references per skill**: 20 new references in total.
+- Increased the library from 55 to **75 skill-local Markdown references** (15 per skill).
+- Added reference-confidence audits, controlled design-space selection, and blockout acceptance test cards.
+- Added part/interface contracts, root-cause diagnostics, gameplay-scale tests, and revision acceptance cards.
+- Added route-first environment validation, modular-kit seam tests, player-clearance casebooks, and composition scorecards.
+- Added organic identity/proportion audits, attachment diagnostics, surface-rhythm workbooks, and acceptance cards.
+- Added evidence-based visual scoring, asset-family style contracts, regression/risk logs, and release test-coverage records.
+- Kept exactly five Agent Skills and Markdown-only skill/reference files for importer compatibility.
 
-## What's new in V3.0
+## Production workflow
 
-- Added a V3 production protocol to all five skills while preserving the V2 guidance.
-- Added three specialist references to every skill: 15 new references and **55 skill-local references total**.
-- Added reference-to-blockout decisions, a silhouette test lab, and an originality workbench.
-- Added connection/support logic, edge-profile rules, and a detail-purpose audit for hard-surface assets.
-- Added player-journey planning, modular connection specifications, and avatar/camera clearance review.
-- Added organic volume-flow diagnostics, character identity priorities, and controlled cluster composition.
-- Added severity-ranked geometry review, asset-family consistency comparison, and a final evidence/handoff template.
-- Kept exactly five Agent Skills and Markdown-only file compatibility.
-
-## Recommended workflow
-
-1. Provide the game brief and actual visual references. State what each image should guide: shape, proportions, construction, style, or camera scale.
-2. Use **Form & Silhouette Design** to produce the evidence register, design DNA, proportions, and blockout plan.
-3. Use the matching specialist skill: **Hard-Surface**, **Environment & Architecture**, or **Stylized & Organic**.
-4. Use **Model Polish & Style Cohesion** to review defects, camera readability, and asset-family consistency.
-5. Inspect the actual model in the authoring tool and target Roblox experience. Report only tests that were performed.
+1. **Supply real references.** State which image guides silhouette, proportion, construction, style, or camera scale. The written library does not replace task-specific visual references.
+2. **Approve the design.** Use Form & Silhouette Design to register evidence, separate observations from assumptions, explore controlled variants, and pass the blockout tests.
+3. **Build with the specialist.** Choose Hard-Surface, Environment & Architecture, or Stylized & Organic according to the asset.
+4. **Validate at player scale.** Use the relevant V4 test cards and record visual findings separately from technical or runtime checks.
+5. **Review and hand off.** Use Model Polish & Style Cohesion to prioritise defects, compare the asset family, log revisions, and state exactly what was tested.
 
 ## How the three production packs work together
 
 | 3D Modeling Production Suite | Blender Production Suite | UI/UX Production Suite |
 |---|---|---|
-| Defines form, proportion, construction, and visual quality | Handles Blender operations, UVs/materials, rigging, and export workflow | Designs interfaces, GUI engineering, interaction, and UI QA |
+| Defines form, proportion, construction, spatial shape, and visual quality | Handles Blender operations, UVs/materials, rigging, animation, and export workflow | Designs interfaces, GUI engineering, interaction, responsive layouts, and UI QA |
 
-These packs have separate responsibilities and can be used together. The 3D Modeling Suite is not a replacement for the Blender or UI/UX pack.
+These packs have separate responsibilities and can be used together. The 3D Modeling Suite does not replace the Blender or UI/UX pack.
 
 ## Structure and compatibility
 
-Each of the five skill folders contains one SKILL.md and **eleven skill-local Markdown references**. That is 55 references across five skills. The root README and reference index are documentation, not additional skills. All skill and reference files are Markdown.
+- Exactly **5 Agent Skills**.
+- Each skill contains one `SKILL.md` and **15 skill-local Markdown references**.
+- **75 references total** across the five skills.
+- The root README and `references/README.md` are documentation, not additional skills.
+- All skill instructions and reference files are Markdown.
+
+The reference index is at [references/README.md](references/README.md).
 
 ## Important limits
 
-- These are Agent Skills and Markdown references, not a modelling application, Roblox Studio plugin, or automatic quality guarantee.
-- Reference documents contain written workflows, matrices, checklists, and text-based design aids; they are not a supplied image library or screenshots.
+- These are Agent Skills and written references, not a modelling application, Roblox Studio plugin, or automatic quality guarantee.
+- Reference documents contain workflows, matrices, checklists, test cards, and text-based design aids; they are not a supplied image library or screenshot pack.
 - For reference-led results, provide actual images for the current asset task. Written guidance cannot replace missing visual evidence.
-- No fixed polygon count, bevel width, or proportion is universal. Choose budgets based on asset role, target camera, and experience needs.
-- A clean render or completed checklist does not prove the model is ready for a live Roblox experience.
-
-## Reference library
-
-Open [references/README.md](references/README.md) for the index of all 55 skill-local references.
+- No fixed polygon count, bevel width, or proportion is universal. Choose budgets based on asset role, target camera, style, and experience needs.
+- A design approval or clean render does not prove collision correctness, scripting behaviour, performance, or readiness in a live Roblox experience.
 
 ---
 **Independent project:** not an official Roblox, Blender, or Anthropic product.
