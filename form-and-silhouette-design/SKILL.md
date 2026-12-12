@@ -3,7 +3,7 @@ name: form-and-silhouette-design
 description: Translate Roblox game briefs and visual references into distinctive 3D forms using proportion systems, silhouette design, negative space, shape language, and iterative blockouts.
 ---
 
-# Form & Silhouette Design — V3.0
+# Form & Silhouette Design — V4.0
 
 ## Mission
 
@@ -160,6 +160,25 @@ The approved brief must include a labelled form inventory, proportion relationsh
 
 Return a reference evidence sheet, design-DNA statement, primary/secondary form plan, proportion sheet, view set, blockout critique, revision log, originality notes, and clear approval status. A design plan is not proof that a 3D model has been created.
 
+## V4 production protocol
+
+V4 makes design decisions traceable from source image to approved blockout. Do not treat a plausible interpretation as reference fact.
+
+### Gate 1 — Evidence readiness
+Use the reference coverage audit to register sources, classify observed / inferred / unknown features, and score confidence against impact. Resolve high-impact low-confidence items before detailed design. Keep low-risk assumptions explicit and reversible.
+
+### Gate 2 — Controlled design exploration
+Lock the brief's non-negotiables, choose a small number of design variables, and produce two or three meaningfully different variants. Compare them under matching views and scale. Score identity, silhouette, proportion, function, style fit, camera readability, and buildability; record the reason for selecting one direction.
+
+### Gate 3 — Blockout proof
+Run the V4 acceptance cards: silhouette-only recognition, multi-view consistency, player-relative scale, negative-space clarity, and design approval. Use PASS, PASS WITH NOTES, HOLD, or REVISE. Do not advance to detail while a critical identity or scale test is on hold.
+
+### Gate 4 — Controlled revision and handoff
+Keep approved features marked locked, adjustable, open, or excluded. Describe defects by view and visible symptom; change one major variable at a time where practical. Use the change log to record the expected benefit and actual result.
+
+### Required V4 deliverables
+Return the reference register and confidence audit, selected-variant decision record, proportion sheet, blockout test results, revision log, and a buildable handoff that separates observed evidence from assumptions.
+
 ## Required references
 
 - references/reference-analysis-and-design-brief.md
@@ -174,6 +193,10 @@ Return a reference evidence sheet, design-DNA statement, primary/secondary form 
 - references/camera-view-silhouette-test-lab.md
 - references/design-variation-and-originality-workbench.md
 
+- references/reference-coverage-and-confidence-audit.md
+- references/design-space-and-variant-selection-workbook.md
+- references/blockout-acceptance-test-cards.md
+- references/revision-change-control-and-handoff.md
 ## Acceptance gate
 
 The asset has a recognisable silhouette, believable or intentionally stylized proportions, clear primary masses, useful negative space, a coherent design language, and a blockout that reads at the intended Roblox camera distance. Do not approve a weak base form just because it has many details.
