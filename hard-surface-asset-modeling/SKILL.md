@@ -3,7 +3,7 @@ name: hard-surface-asset-modeling
 description: Design and model polished hard-surface Roblox assets such as props, tools, furniture, machinery, devices, fictional game props, and mechanical assemblies through strong construction logic, clean transitions, layered forms, and deliberate detail.
 ---
 
-# Hard-Surface Asset Modeling — V3.0
+# Hard-Surface Asset Modeling — V4.0
 
 ## Mission
 
@@ -152,6 +152,28 @@ Inspect front, side, top where relevant, three-quarter, and in-game camera views
 
 Return an assembly map, part-purpose list, connection/support notes, edge-profile rules, detail audit, view-based defect list, revision priorities, and unresolved assumptions. Do not claim mechanical function, collision correctness, or Roblox readiness without the relevant tests.
 
+## V4 production protocol
+
+V4 treats a hard-surface asset as a readable assembly rather than a pile of panels. Every major part needs a role, a host or support relationship, and a reason to exist.
+
+### Gate 1 — Assembly contract
+Create a part inventory with stable IDs. For each major interface, define origin, direction, contact type, thickness relationship, transition, visibility, and evidence. Establish which parts are primary structure, functional components, covers, and accents.
+
+### Gate 2 — Construction pass
+Build primary body, supports, functional interfaces, covers, then identity details. Review the assembly from multiple views. A seam must communicate a part boundary, opening, or intentional design feature; it should not be added simply to make the surface busier.
+
+### Gate 3 — Root-cause diagnostics
+When the asset feels generic, pasted together, noisy, or implausible, diagnose the cause before editing. Use the V4 failure table to distinguish weak primary mass, unclear attachment, inconsistent edge language, unsupported overhangs, accidental intersections, and excessive detail. Correct the underlying form or interface before adding decoration.
+
+### Gate 4 — Gameplay-scale validation
+Test primary form, part boundaries, contact/support readability, detail density, and player-relative scale at close, gameplay, and thumbnail distances. Record visual review separately from collision, interaction, and runtime testing.
+
+### Gate 5 — Revision acceptance
+After a correction, compare matching views and run a regression check on silhouette, scale, required openings, attachments, and neighbouring asset style. Close the issue only when the stated defect is improved and no critical feature is damaged.
+
+### Required V4 deliverables
+Return a part map, interface contract, assembly sequence, failure-diagnostic notes, gameplay-scale test sheet, revision acceptance record, and unresolved technical checks.
+
 ## Required references
 
 - references/primitive-to-primary-form.md
@@ -166,6 +188,10 @@ Return an assembly map, part-purpose list, connection/support notes, edge-profil
 - references/edge-profile-and-transition-library.md
 - references/detail-purpose-and-function-audit.md
 
+- references/assembly-interface-contract-and-part-map.md
+- references/hard-surface-failure-diagnostics.md
+- references/gameplay-scale-and-part-legibility-tests.md
+- references/hard-surface-revision-acceptance-cards.md
 ## Acceptance gate
 
 The asset has a clear primary mass, coherent construction, consistent edge language, deliberate secondary details, and a readable silhouette. It looks polished because its forms and transitions are controlled—not because every surface is covered in detail.
