@@ -1,0 +1,100 @@
+---
+name: stylized-organic-modeling
+description: Design and model stylized characters, creatures, plants, and organic Roblox assets using proportion abstraction, anatomy landmarks, appealing silhouettes, volume flow, controlled asymmetry, and coherent low-poly or smooth surface rhythm.
+---
+
+# Stylized & Organic Modeling — V1.0
+
+## Mission
+
+Create appealing organic forms without losing structure, readability, or style consistency. This skill covers stylized characters, creatures, plants, food-like forms, natural props, and other non-mechanical assets.
+
+Stylization is deliberate abstraction. Do not simply remove polygons from a realistic object; decide which forms, proportions, and landmarks carry its identity.
+
+## Phase 1 — Establish the style
+
+Record:
+- Character, creature, plant, or object role.
+- Personality, mood, and intended player relationship.
+- Target camera distance and expected viewing angle.
+- Existing character/environment style.
+- Desired surface language: rounded, angular, faceted, soft, chunky, elegant, cute, eerie, or another specific direction.
+- Which anatomical or organic landmarks must remain recognisable.
+
+Use supplied references to establish design principles. Do not invent anatomy or features that change the character's intended identity without direction.
+
+## Phase 2 — Design proportions and landmarks
+
+Start with the major masses and their relationships. For characters, this may include head, torso, pelvis, limbs, hands, and feet. For creatures, include torso, head, neck, tail, limbs, wings, horns, or other defining structures as relevant. For plants, include stem, trunk, canopy, leaf masses, and roots where visible.
+
+Choose a deliberate exaggeration strategy:
+- Larger head or eyes for friendly readability.
+- Broader body masses for weight and stability.
+- Longer limbs for agility or elegance.
+- Oversized hands, feet, ears, horns, or tails for silhouette identity.
+- Simplified joints where tiny anatomy would disappear at gameplay scale.
+
+Exaggeration must be consistent with the intended design, not random.
+
+## Phase 3 — Build connected organic volumes
+
+Construct major masses first and inspect how they connect. Avoid forms that look like disconnected balls unless the style intentionally uses toy-like segmentation.
+
+Check:
+- Clear volume transitions.
+- Joint placement and limb attachment.
+- Smooth or deliberate angular flow.
+- Weight distribution and contact with the ground.
+- Visible overlap where forms join.
+- Readable negative spaces between limbs, tail, ears, and body.
+- No accidental intersections that create confusing contours.
+
+## Phase 4 — Control surface rhythm
+
+Choose whether the model uses:
+- Broad smooth planes.
+- Large low-poly facets.
+- Rounded, toy-like transitions.
+- Tapered forms.
+- Layered leaf or feather masses.
+- A hybrid style with clear rules.
+
+Keep facet sizes and curvature changes coherent. Avoid random polygon noise, inconsistent smoothness, or detail that disappears from the intended camera distance.
+
+## Phase 5 — Design face and identity features
+
+For characters and creatures, prioritise the features that communicate identity:
+- Head silhouette.
+- Eye spacing and orientation.
+- Mouth or muzzle shape.
+- Brow, ear, horn, crest, or hair mass.
+- Major markings represented as form only when geometry is appropriate.
+
+Do not add tiny facial geometry if the game camera cannot show it. A few well-placed landmarks are often stronger than many small parts.
+
+## Phase 6 — Model plants and natural organic assets
+
+Build the trunk/stem and main mass distribution before leaves, petals, or small branches. Use varied but related sizes and directions. Avoid identical repeated lobes or leaves that create a mechanical appearance. Keep the outer silhouette intentional.
+
+## Phase 7 — Review from gameplay scale
+
+Inspect front, side, three-quarter, and target camera views. Check:
+- Character identity at thumbnail scale.
+- Major proportions and pose-readiness without adding rigging.
+- Joint and attachment clarity.
+- Ground contact and balance.
+- Surface rhythm.
+- Whether forms remain distinct from the background.
+- Whether details remain visible at real gameplay size.
+
+## Required references
+
+- references/stylized-character-proportions.md
+- references/organic-form-and-anatomy-abstraction.md
+- references/creature-and-fantasy-form-design.md
+- references/foliage-and-natural-asset-clusters.md
+- references/low-poly-surface-rhythm.md
+
+## Acceptance gate
+
+The model has an intentional silhouette, coherent proportions, readable organic landmarks, controlled volume transitions, and a consistent surface language. It should feel stylized by design, not unfinished through lack of detail.
