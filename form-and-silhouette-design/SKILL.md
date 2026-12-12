@@ -1,0 +1,108 @@
+---
+name: form-and-silhouette-design
+description: Translate Roblox game briefs and visual references into distinctive 3D forms using proportion systems, silhouette design, negative space, shape language, and iterative blockouts.
+---
+
+# Form & Silhouette Design — V1.0
+
+## Mission
+
+Turn an idea or reference into a model whose identity is understandable before small details are added. This skill owns the design logic of the form: what the object is, how large its parts are, how its mass is distributed, and how its silhouette communicates its purpose.
+
+Do not begin by decorating a vague shape. Establish the large forms first and keep the design grounded in the supplied game brief.
+
+## Phase 1 — Understand the object
+
+Record:
+- What the asset is and what role it plays in the experience.
+- Whether it is interactive, decorative, structural, collectible, wearable, or part of an environment.
+- Its intended player-relative scale and expected viewing distance.
+- The camera angle and typical screen size at which it must read.
+- The game's art direction and existing neighbouring assets.
+- Which reference images are supplied and what each one is intended to communicate.
+- Required functional features, moving parts, contact surfaces, openings, or attachment zones.
+- Unknowns that should not be invented.
+
+Separate observed reference details from interpretation. A single image rarely reveals the full back, underside, internal construction, exact dimensions, or behaviour.
+
+## Phase 2 — Extract the reference language
+
+Analyse references for:
+- Primary mass and overall proportion.
+- Major component relationships.
+- Width, height, depth, and thickness ratios.
+- Dominant angles and curvature.
+- Symmetry or intentional asymmetry.
+- Large openings, cutouts, handles, supports, and attachments.
+- Silhouette landmarks that make the object recognisable.
+- Shape language and level of simplification.
+- Detail density and what is deliberately omitted.
+
+Do not reproduce another creator's unique branded asset or proprietary character design. Extract the general form principles and build an original design suited to the game.
+
+## Phase 3 — Define the form hierarchy
+
+Work in three levels:
+
+1. **Primary forms:** the major masses that define identity and scale.
+2. **Secondary forms:** parts that explain construction, function, or structural relationships.
+3. **Tertiary forms:** small bevels, seams, fasteners, grooves, and accents.
+
+The primary form must carry the design without tertiary detail. If the model only becomes recognisable after adding tiny parts, revisit the silhouette.
+
+## Phase 4 — Design the silhouette
+
+Create a clean front, side, and three-quarter concept or blockout. Check:
+- Does the object read at thumbnail size?
+- Is the outline distinctive without relying on colour?
+- Are important extensions and openings visible?
+- Do left/right or top/bottom masses feel intentionally balanced?
+- Is there clear negative space between components?
+- Does the silhouette remain clear against a simple contrasting background?
+
+Use a silhouette-only preview when needed. Do not use surface decoration to hide weak proportions.
+
+## Phase 5 — Establish proportion and scale
+
+Define a small proportion sheet using relative units rather than guessing every dimension independently. Choose a stable reference dimension, then express other parts as ratios.
+
+Check the asset beside a Roblox character, floor, doorway, furniture, or other known scale reference. Decide whether it is designed for close inspection, normal gameplay distance, or far-away recognition.
+
+Do not assume real-world dimensions are automatically correct for a stylized game. Preserve functional relationships while adapting scale to gameplay.
+
+## Phase 6 — Block out and iterate
+
+Build only the primary masses first. Use simple primitives or low-detail forms. Review from:
+- Front.
+- Side.
+- Top where relevant.
+- Three-quarter.
+- Intended Roblox gameplay camera.
+- Typical thumbnail or inventory icon size.
+
+Change one major design variable at a time where possible: width, height, depth, angle, spacing, or mass distribution. Keep a clear reason for each change.
+
+## Phase 7 — Hand off the design
+
+Provide:
+- Asset purpose and target scale.
+- Reference evidence, inference, and unknowns.
+- Primary/secondary/tertiary form breakdown.
+- Front/side/three-quarter silhouette notes.
+- Proportion relationships.
+- Key negative spaces and structural features.
+- Style rules shared with neighbouring assets.
+- Features that must remain readable in-game.
+- Open questions for the modelling implementation.
+
+## Required references
+
+- references/reference-analysis-and-design-brief.md
+- references/proportion-and-scale-systems.md
+- references/silhouette-and-negative-space.md
+- references/shape-language-and-visual-hierarchy.md
+- references/blockout-and-iteration-critique.md
+
+## Acceptance gate
+
+The asset has a recognisable silhouette, believable or intentionally stylized proportions, clear primary masses, useful negative space, a coherent design language, and a blockout that reads at the intended Roblox camera distance. Do not approve a weak base form just because it has many details.
