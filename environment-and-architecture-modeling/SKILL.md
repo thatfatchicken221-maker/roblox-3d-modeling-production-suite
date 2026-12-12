@@ -3,7 +3,7 @@ name: environment-and-architecture-modeling
 description: Model coherent Roblox environments, buildings, rooms, streets, modular architecture, terrain forms, and set pieces using spatial planning, player scale, massing, modular logic, navigability, and composition.
 ---
 
-# Environment & Architecture Modeling — V1.0
+# Environment & Architecture Modeling — V2.0
 
 ## Mission
 
@@ -93,6 +93,34 @@ Inspect from player eye height and the actual game camera. Check:
 - Whether background forms distract from playable spaces.
 - Whether focal spaces are visually distinct.
 
+## V2 production protocol
+
+Use this skill for rooms, buildings, streets, modular architecture, playable spaces, natural set pieces, and cohesive environment structures. Prioritise player navigation and spatial composition before façade decoration.
+
+### A. Plan the player journey through space
+
+Use `references/level-blockout-and-spatial-flow.md` to define entry, activity zones, transitions, landmarks, alternate routes, and exits. Create a top-down relationship sketch and identify the likely camera views. Separate playable space from background scenery.
+
+### B. Greybox the major masses
+
+Build floor, wall, ceiling, platform, roof, terrain, and landmark volumes. Walk the layout at Roblox avatar scale. Check turning space, door/corridor clearance, interaction zones, sightlines, and camera obstructions before detailing.
+
+### C. Design a complete modular kit
+
+Use existing V1 modular-kit guidance, then `references/modular-kit-variation-cookbook.md` to define connection units, corners, openings, roof transitions, and controlled variants. Test a small sample build before expanding the kit. Do not solve every gap with a random filler prop.
+
+### D. Control the visual density
+
+Use `references/environment-detail-density-map.md` to assign focal, playable-support, atmospheric, transition, and quiet zones. A hero entrance may warrant more refinement than distant background buildings. Repetition multiplies detail and visual noise.
+
+### E. Review in the actual route and camera
+
+Inspect important player positions, not only a free-flying overview. Confirm that landmarks guide rather than compete, entrances are legible, and set dressing does not obstruct movement. Record issues by location and view.
+
+### Required output
+
+Return a spatial plan, player route, zone purpose list, massing and landmark plan, modular-kit contract, detail-density map, avatar-scale checks, and unresolved navigation questions. Mark decorative-only regions clearly so they are not overbuilt.
+
 ## Required references
 
 - references/modular-kit-and-grid-planning.md
@@ -100,6 +128,9 @@ Inspect from player eye height and the actual game camera. Check:
 - references/interior-space-and-player-scale.md
 - references/terrain-rocks-and-natural-clusters.md
 - references/environmental-composition-and-landmarks.md
+- references/level-blockout-and-spatial-flow.md
+- references/modular-kit-variation-cookbook.md
+- references/environment-detail-density-map.md
 
 ## Acceptance gate
 
